@@ -435,4 +435,4 @@ curl.exe -i -X OPTIONS https://api.pnpline.cn/v1/inquiries -H 'Origin: https://p
 - [Tablestore Stream과 FC](https://help.aliyun.com/zh/tablestore/table-store-service/use-function-compute): 같은 리전의 변경 이벤트 후속 처리.
 - [DirectMail 발신 도메인](https://help.aliyun.com/zh/direct-mail/user-guide/how-to-configure-sending-domain-names): 발신 전용 하위 도메인과 DNS 검증.
 
-저장소의 주요 근거는 `output/pnpline-web-zh/next.config.ts`, `app/quote-inquiry.tsx`, `app/site-data.ts`, `app/privacy/page.tsx`, `app/structured-data.ts`, `app/landing.tsx`, `app/hero-journey.ts`, `qa.cjs`, `schema-render-check.cjs`, `schema-check.cjs`이며, 내부 운영 결정은 `docs/wayfinder/tickets/technical-delivery-architecture.md`를 참고했다. 이 문서는 제안 절차이며 배포 성공이나 전환 빌드 통과의 증거가 아니다.
+저장소의 주요 근거는 `output/pnpline-web-zh/next.config.ts`, `app/quote-inquiry.tsx`, `app/site-data.ts`, `app/privacy/page.tsx`, `app/structured-data.ts`, `app/landing.tsx`, `app/hero-journey.ts`, `qa.cjs`, `schema-render-check.cjs`, `schema-check.cjs`이며, 내부 운영 결정은 `docs/archive/2026-prelaunch/wayfinder/tickets/technical-delivery-architecture.md`를 참고했다. 이 문서는 제안 절차이며 배포 성공이나 전환 빌드 통과의 증거가 아니다.

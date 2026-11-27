@@ -25,7 +25,7 @@ PNPLINE은 미국 창고를 직접 운영한다. 중국 출고, 미국 보관, �
 ## Capabilities and Constraints
 
 - MVP 공개 경로는 메인 랜딩 `/`와 개인정보 처리방침 `/privacy/`다. 서비스와 견적은 메인 페이지 안에서 접근한다.
-- 콘텐츠 기준은 `docs/pnpline-china-source-content/pnpline-landing-mvp-copy-v4.zh-CN.md`다. 한국어 문서는 검토용 번역이다.
+- 제작 원고의 근거는 [V4 중국어 원고](docs/pnpline-china-source-content/pnpline-landing-mvp-copy-v4.zh-CN.md)이며 한국어 문서는 검토용 번역이다. 이후 SEO·본문 수정이 반영된 운영 문안은 [현재 중문 앱](output/pnpline-web-framer-zh-cn-v1/README.md)의 `app/` 소스와 [문서 안내](docs/README.md)를 기준으로 확인한다.
 - 히어로는 스크롤 위치를 영상 시점에 대응한다. 아래로 스크롤하면 이후 시점, 위로 이동하면 이전 시점을 표시하고, 멈추면 현재 시점을 유지한다. 자동 재생·반복 재생·재생 버튼을 기본 경험으로 추가하지 않는다.
 - 영상 끝까지 스크롤하지 않아도 서비스와 견적에 접근할 수 있어야 한다.
 - 사용자가 삭제한 스크롤 안내 문장과 콘셉트 표식, S1~S7 장면 해설표는 공개 원고에 다시 넣지 않는다.

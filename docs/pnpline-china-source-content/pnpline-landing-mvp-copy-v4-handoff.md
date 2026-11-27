@@ -63,8 +63,8 @@ V3는 서비스·가격·시설·정책 상세 페이지로 분기하는 홈 원
 
 ## 원자료와 이슈 연결
 
-- V3 원문: `pnpline-home-a-content-brief-v3.md`. 직영 운영 확인과 서비스 설명을 재사용하고 분기형 구조는 대체했다.
-- 기존 페이지별 IA: `docs/pnpline-cn-page-ia.md`. 비용·서비스 차이·상담 준비·개인정보 항목의 원자료다.
+- V3 원문: `../archive/2026-prelaunch/pnpline-china-source-content/pnpline-home-a-content-brief-v3.md`. 직영 운영 확인과 서비스 설명을 재사용하고 분기형 구조는 대체했다.
+- 기존 페이지별 IA: `docs/archive/2026-prelaunch/pnpline-cn-page-ia.md`. 비용·서비스 차이·상담 준비·개인정보 항목의 원자료다.
 - 분류 원장: `docs/mvp-page-disposition.json`. 32개 중 2개 유지·26개 통합·4개 보류라는 범위는 바꾸지 않는다.
 - #22: V4의 랜딩 원고 조립·보완. #21/#23/#26/#29/#31/#34: 각 전문 영역의 요약 검수와 증빙 보완.
 - #33: 중국어·콘텐츠 승인. #41/#11: 폼과 동의·개인정보 검수. #63: V4의 전체 흐름을 사용해 디자인 비교. #42: 스크롤 시점 제어·히어로 UI·앵커·미디어 구현.

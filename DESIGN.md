@@ -141,7 +141,7 @@ components:
 
 # Design System: PNPLINE 몰입형 V3
 
-> 2026-11-01: 이 파일의 본문과 frontmatter는 과거 V3 구현 기록이다. 최신 전체 페이지 V5는 [PNPLINE 디자인 방향](docs/pnpline-design-direction-2026-11-01.ko.md)과 [단일 페이지 섹션 계획](docs/pnpline-single-page-section-plan-2026-11-01.ko.md)을 적용한 [로컬 구현](output/landing-reference-v5/README.md)이다. 데스크톱·모바일·페이지 모션 감소 토글의 [브라우저 검증 기록](output/landing-reference-v5/QA.md)을 참고한다. 새 이미지 대신 IMAGE 자리표시자를 사용하며 실제 문의 전송과 정식 개인정보 문안은 연결 전이다.
+> 2026-11-27 문서 정리: 현재 구현은 [중문 앱](output/pnpline-web-framer-zh-cn-v1/README.md)과 [문서 안내](docs/README.md)를 확인한다. 이 문서의 V3 토큰 및 [V5 디자인 방향](docs/archive/2026-prelaunch/pnpline-design-direction-2026-11-01.ko.md)·[섹션 계획](docs/archive/2026-prelaunch/pnpline-single-page-section-plan-2026-11-01.ko.md)은 과거 제작 기록이다. 예전 `output/landing-reference-v5/README.md`와 `QA.md`는 현재 로컬에 없다.
 
 ## Overview
 

@@ -1,0 +1,154 @@
+﻿문서폴더 상대경로,권고,크기 bytes,판단 근거
+aliyun-oss-esa-fc-deployment-runbook.ko.md,유지 및 갱신,38774,"배포·장애복구 문서는 필요. 현재 본문은 실행 전 제안 및 과거 앱 경로를 기준으로 하므로 현행 release-zh 배포, 바이두 DNS 유지, ESA 갱신 및 영상 캐시 구조로 갱신 필요."
+aliyun-provisioning/cost-estimate.ko.md,과거 자료 보관,6288,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/esa-dns-verification-failed.jpg,과거 자료 보관,72321,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/esa-payment-success.jpg,과거 자료 보관,52390,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/esa-preview-origin-record.jpg,과거 자료 보관,87388,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/esa-preview-quote.jpg,과거 자료 보관,101571,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/esa-preview-rewrite-rules.jpg,과거 자료 보관,73414,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/esa-private-origin-authorization.jpg,과거 자료 보관,63625,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/oss-activation-terms.jpg,과거 자료 보관,36939,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/oss-bucket-created.jpg,과거 자료 보관,67802,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/oss-preview-final-upload.jpg,과거 자료 보관,88133,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+aliyun-provisioning/resource-group.jpg,과거 자료 보관,78156,11월 초기 개통·설정·비용 검토 기록. cost-estimate의 OSS/FC 미개통·버킷 미생성 설명은 현행 상태가 아님. 결제 성공 캡처 등 거래·설정 증거는 보관.
+brand-and-trademark/BrandAuthorizationLetter_Aliyun.docx,유지,22622,현재 알리클라우드 ICP/바이두 브랜드 증빙 및 상표 권리 확인에 쓰는 서류. 웹사이트 개발 완료만으로 불필요해지지 않음.
+brand-and-trademark/BrandAuthorizationLetter_Baidu.docx,유지,22563,현재 알리클라우드 ICP/바이두 브랜드 증빙 및 상표 권리 확인에 쓰는 서류. 웹사이트 개발 완료만으로 불필요해지지 않음.
+brand-and-trademark/PNPLINE_US_Trademark_Registration_Certificate_7105097.pdf,유지,501497,현재 알리클라우드 ICP/바이두 브랜드 증빙 및 상표 권리 확인에 쓰는 서류. 웹사이트 개발 완료만으로 불필요해지지 않음.
+chinese-localization-content-inventory.md,과거 자료 보관,10752,32페이지 콘텐츠 기획. 파일 첫머리에서 2페이지 MVP로 대체됐다고 명시.
+chinese-market-localization-seo-strategy.md,과거 자료 보관,12726,초기 다중 페이지 SEO 전략. 후속 SEO 참고 가치는 있으나 현행 구현 명세로 사용하면 안 됨.
+generated-artifacts-policy.ko.md,유지 및 갱신,1203,최종 Blender·렌더 산출물·Git 제외 관리 규칙. 과거 백업 브랜치와 파일 경로는 현재 사실에 맞춰 점검할 필요가 있음.
+mvp-issue-body-updates.json,정리 후보,197258,2026-10-31 GitHub 이슈 본문 변경 payload 및 적용·검증 로그. JSON은 적용 완료 상태이며 런타임/빌드 입력으로 확인되지 않음. 이슈 변경 감사 이력이 필요하면 보관.
+mvp-issue-sync-2026-10-31.json,정리 후보,17245,2026-10-31 GitHub 이슈 본문 변경 payload 및 적용·검증 로그. JSON은 적용 완료 상태이며 런타임/빌드 입력으로 확인되지 않음. 이슈 변경 감사 이력이 필요하면 보관.
+mvp-page-disposition.json,유지,11607,CONTEXT.md / PRODUCT.md의 범위 근거. 32개 원자료를 홈·개인정보로 통합/보류한 승인 기록. 최신 운영 사양 그 자체와는 구분.
+mvp-single-page-scope.md,유지,17331,CONTEXT.md / PRODUCT.md의 범위 근거. 32개 원자료를 홈·개인정보로 통합/보류한 승인 기록. 최신 운영 사양 그 자체와는 구분.
+plan/issue-61-brand-miniature/INPUT-ASSETS.json,과거 자료 보관,2021,9월 #61/#63 이미지·디자인 제작 지시서와 입력 패키지. 현행 운영에는 불필요하나 사용자 참조 이미지·미술 방향 이력이므로 일괄 폐기보다 보관 권고.
+plan/issue-61-brand-miniature/issue-61-codex-prompt.md,과거 자료 보관,49054,9월 #61/#63 이미지·디자인 제작 지시서와 입력 패키지. 현행 운영에는 불필요하나 사용자 참조 이미지·미술 방향 이력이므로 일괄 폐기보다 보관 권고.
+plan/issue-61-brand-miniature/README.md,과거 자료 보관,1886,9월 #61/#63 이미지·디자인 제작 지시서와 입력 패키지. 현행 운영에는 불필요하나 사용자 참조 이미지·미술 방향 이력이므로 일괄 폐기보다 보관 권고.
+plan/issue-61-brand-miniature/references/brand-miniature-style-b.png,과거 자료 보관,3478618,9월 #61/#63 이미지·디자인 제작 지시서와 입력 패키지. 현행 운영에는 불필요하나 사용자 참조 이미지·미술 방향 이력이므로 일괄 폐기보다 보관 권고.
+plan/issue-61-brand-miniature/references/PNP-LINE.webp,과거 자료 보관,5832,9월 #61/#63 이미지·디자인 제작 지시서와 입력 패키지. 현행 운영에는 불필요하나 사용자 참조 이미지·미술 방향 이력이므로 일괄 폐기보다 보관 권고.
+plan/issue-61-brand-miniature-handoff.zip,중복 삭제 후보,3506236,ZIP 내부 5개 파일이 해제된 plan/issue-61-brand-miniature/의 파일들과 바이트 단위로 모두 동일. 해제본을 보관하면 ZIP은 중복.
+plan/issue-61-codex-work-order.md,과거 자료 보관,22343,9월 #61/#63 이미지·디자인 제작 지시서와 입력 패키지. 현행 운영에는 불필요하나 사용자 참조 이미지·미술 방향 이력이므로 일괄 폐기보다 보관 권고.
+plan/PNPLINE-issue-63-option-A-Codex-handoff.md,과거 자료 보관,37935,9월 #61/#63 이미지·디자인 제작 지시서와 입력 패키지. 현행 운영에는 불필요하나 사용자 참조 이미지·미술 방향 이력이므로 일괄 폐기보다 보관 권고.
+pnpline-assets-interactions-2026-11-01.ko.md,과거 자료 보관,20821,landing-reference-v5 및 IMAGE 자리표시자 기준의 과거 에셋 계획.
+pnpline-china-source-content/pnpline-home-a-content-brief-v3.md,과거 자료 보관,43514,문서 첫머리에 V4 통합 원고로 대체됐다고 명시. 운영 사실 확인·초기 원자료 이력 때문에 보관 권고.
+pnpline-china-source-content/pnpline-landing-mvp-copy-v4-handoff.md,유지,10818,V4 중국어 원고·한국어 검토본·인계 기준. PRODUCT.md에서 직접 기준으로 참조. 최신 SEO 수정은 app/*.ts에 있으므로 이 문서를 최신 운영 문안으로 오인하지 않도록 표기 정리 필요.
+pnpline-china-source-content/pnpline-landing-mvp-copy-v4.ko.md,유지,10476,V4 중국어 원고·한국어 검토본·인계 기준. PRODUCT.md에서 직접 기준으로 참조. 최신 SEO 수정은 app/*.ts에 있으므로 이 문서를 최신 운영 문안으로 오인하지 않도록 표기 정리 필요.
+pnpline-china-source-content/pnpline-landing-mvp-copy-v4.zh-CN.md,유지,7935,V4 중국어 원고·한국어 검토본·인계 기준. PRODUCT.md에서 직접 기준으로 참조. 최신 SEO 수정은 app/*.ts에 있으므로 이 문서를 최신 운영 문안으로 오인하지 않도록 표기 정리 필요.
+pnpline-cn-page-ia.md,과거 자료 보관,43266,32페이지의 상세 IA 원자료. 현행 MVP 범위와 전수 대응표가 우선함.
+pnpline-cn-plan_1.docx,과거 자료 보관,44975,2026년 9월 초기 사업·웹 기획. 10페이지 MVP와 다중 페이지 확장안을 담은 역사 자료.
+pnpline-cn-sitemap.md,과거 자료 보관,8718,초기 기획 사이트맵. 실제 배포 sitemap.xml 및 현재 라우트 목록과 구분해야 함.
+pnpline-critique-fixes-20261102/desktop-customers.png,정리 후보,163820,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/desktop-freight.png,정리 후보,102013,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/mobile-freight.png,정리 후보,32586,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/mobile-pricing.png,정리 후보,31491,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/mobile-process.png,정리 후보,43115,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/mobile-quote.png,정리 후보,42778,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/navigation-desktop.png,정리 후보,184582,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/navigation-mobile.png,정리 후보,34908,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/tablet-customers.png,정리 후보,97188,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-fixes-20261102/tablet-pricing.png,정리 후보,62605,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d01-services.png,정리 후보,106294,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d02-freight.png,정리 후보,90071,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d03-fulfillment.png,정리 후보,119058,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d04-returns.png,정리 후보,147397,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d05-import.png,정리 후보,128539,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d06-erp.png,정리 후보,138794,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d07-customers.png,정리 후보,171986,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d08-warehouse.png,정리 후보,185600,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d09-systems.png,정리 후보,104306,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d10-process.png,정리 후보,145066,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d11-pricing.png,정리 후보,98345,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d12-pricing-import.png,정리 후보,95007,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d13-pricing-conditions.png,정리 후보,92690,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d14-faq.png,정리 후보,101505,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d15-quote-empty.png,정리 후보,133880,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d16-footer.png,정리 후보,95489,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d17-customer-heading.png,정리 후보,179107,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d18-freight-compare.png,정리 후보,107315,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d19-privacy.png,정리 후보,82941,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d20-quote-preview.png,정리 후보,108404,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d21-b2b-line.png,정리 후보,171737,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d22-freight-conflict.png,정리 후보,101243,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/d23-compare-opens-away.png,정리 후보,140725,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m01-services.png,정리 후보,34025,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m02-freight.png,정리 후보,34923,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m03-outbound.png,정리 후보,42755,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m04-import.png,정리 후보,44302,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m05-connections.png,정리 후보,48867,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m06-customers.png,정리 후보,47143,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m07-warehouse.png,정리 후보,51555,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m08-system-requirements.png,정리 후보,36014,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m09-process.png,정리 후보,45246,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m10-pricing.png,정리 후보,23739,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m11-pricing-import.png,정리 후보,36935,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m12-pricing-cond.png,정리 후보,43975,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m13-faq.png,정리 후보,37300,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m14-quote-top.png,정리 후보,35757,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m15-quote-validation.png,정리 후보,45054,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m16-footer.png,정리 후보,26210,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m17-footer-distribution.png,정리 후보,37349,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m18-faq-keyboard.png,정리 후보,39583,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m19-freight-scrolled.png,정리 후보,40425,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/m20-erp.png,정리 후보,45450,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t01-quote.png,정리 후보,83533,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t02-pricing-import.png,정리 후보,77109,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t03-warehouse.png,정리 후보,118990,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t04-customers.png,정리 후보,93300,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t05-freight.png,정리 후보,67763,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t06-faq.png,정리 후보,87152,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t07-services.png,정리 후보,64239,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t08-outbound.png,정리 후보,74895,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t09-import.png,정리 후보,99131,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t10-connections.png,정리 후보,94538,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t11-system-requirements.png,정리 후보,72713,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t12-process.png,정리 후보,96415,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t13-pricing.png,정리 후보,74088,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t14-pricing-conditions.png,정리 후보,80191,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-critique-screens-20261102/t15-footer.png,정리 후보,63346,과거 UX 검토 PNG 캡처. 운영 빌드 입력이 아니며 당시 회귀 증거가 필요하면 보고서와 외부 보관. 이미지 속 개별 문제의 현재 해결 여부를 뜻하지 않음.
+pnpline-design-direction-2026-11-01.ko.md,과거 자료 보관,22299,과거 V5 디자인 정의. 루트 DESIGN.md에서 참조하므로 이동 시 링크 정리 필요.
+pnpline-generation-budget-2026-11-01.json,과거 자료 보관,2456,과거 이미지 생성 예산·승인 기록. approved-reserved 잔여 상태가 있어 삭제·자동 초기화보다 이력 보관 권고.
+pnpline-impeccable-critique-2026-11-02.ko.md,과거 자료 보관,48332,11월 2일 과거 앱 UX 검토와 후속 수정 기록. 미해결 문의 접수 항목의 이력도 있어 보고서 자체는 보관 권고.
+pnpline-impeccable-design-plan.md,과거 자료 보관,7068,제작 전 디자인 제안. 이후 실제 구현이 생겼으므로 현재 운영 명세에서 제외 가능.
+pnpline-korea-source-content/pages/3PL.md,과거 자료 보관,12337,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/about.md,과거 자료 보관,8705,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/air.md,과거 자료 보관,11436,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/amazon.md,과거 자료 보관,11094,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/b2c-express.md,과거 자료 보관,11900,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/blog.md,과거 자료 보관,3443,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/customs-fda.md,과거 자료 보관,13375,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/customs-fta.md,과거 자료 보관,10261,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/customs-ior.md,과거 자료 보관,11475,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/customs-tariff.md,과거 자료 보관,14751,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/customs.md,과거 자료 보관,11502,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/d2c.md,과거 자료 보관,11768,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/home.md,과거 자료 보관,9294,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/ocean.md,과거 자료 보관,7061,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/pnpline-home-a-content-brief-v3.md,과거 자료 보관,42127,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/privacy.md,과거 자료 보관,11736,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/quote.md,과거 자료 보관,9009,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/retail.md,과거 자료 보관,11633,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/returns-recovery.md,과거 자료 보관,8942,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/shopify.md,과거 자료 보관,10670,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/support.md,과거 자료 보관,31900,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/system-air.md,과거 자료 보관,5244,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/system-ocean.md,과거 자료 보관,5441,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/system-wms.md,과거 자료 보관,5253,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/system.md,과거 자료 보관,3967,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/tiktok.md,과거 자료 보관,11177,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/pages/transport.md,과거 자료 보관,6447,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-korea-source-content/README.md,과거 자료 보관,4274,한국어 원사이트의 9월 추출본/과거 V3 원고. 실행 의존성은 없지만 서비스 설명의 출처와 향후 콘텐츠 확장 자료이므로 삭제보다 보관.
+pnpline-single-page-section-plan-2026-11-01.ko.md,과거 자료 보관,26174,landing-reference-v5의 섹션 계획. 루트 DESIGN.md에서 참조하므로 이동 시 링크 정리 필요.
+pnpline-v4-body-ux-writing-2026-11-02.ko.md,과거 자료 보관,5428,과거 영문 앱 및 localhost:3091 기준 UX 문구 점검. 현행 중문 앱의 최신 본문 기준이 아님.
+wayfinder/design-system-v1.md,과거 자료 보관,11058,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/pnpline-cn-map.md,과거 자료 보관,10844,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/scroll-world-concept-v1.md,과거 자료 보관,12288,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/brand-and-visual-evidence.md,과거 자료 보관,1029,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/content-and-evidence-approval.md,과거 자료 보관,2484,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/production-spec-scope.md,과거 자료 보관,830,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/release-and-home-experience.md,과거 자료 보관,866,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/scroll-world-art-direction.md,과거 자료 보관,1058,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/scroll-world-camera-and-journey.md,과거 자료 보관,1077,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/scroll-world-concept-key-visual-and-style-guide.md,과거 자료 보관,3716,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/scroll-world-media-delivery-spec.md,과거 자료 보관,2099,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/scroll-world-mobile-and-budget.md,과거 자료 보관,1108,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.
+wayfinder/tickets/technical-delivery-architecture.md,과거 자료 보관,7940,제작 전 의사결정·티켓·콘셉트 명세. 일부 Open/Blocked/In progress 표기 및 프레임워크 미확정 설명은 과거 상태. 제작 승인 근거는 보존하고 현재 운영 기준에서 제외.

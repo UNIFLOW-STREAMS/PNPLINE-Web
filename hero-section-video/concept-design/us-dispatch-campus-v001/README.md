@@ -25,7 +25,7 @@
 4. 전체 공간 블록아웃 Master 지시서 v0.1의 E-10~E-12 및 S7 요구를 확인했다.
    `hero-section-video/blockout/plan/master-blockout/master-codex-instructions.md`
    하나의 고정된 세계, 출고 마당·공통 진출 도로·분기·목적지 건물군이라는 구성 근거로 사용했다. 문서 안의 과거 실행 명령은 이번 작업의 새 작업 지시로 취급하지 않았다.
-5. `docs/wayfinder/tickets/scroll-world-art-direction.md`: 정밀 산업형 미니어처 디오라마, 장난감 느낌을 피하고 실제 산업 구조를 읽히게 한다.
+5. `docs/archive/2026-prelaunch/wayfinder/tickets/scroll-world-art-direction.md`: 정밀 산업형 미니어처 디오라마, 장난감 느낌을 피하고 실제 산업 구조를 읽히게 한다.
 6. `hero-section-video/blockout/truck-camera-smooth-v001/README.md`: 기존 트럭 카메라의 평활화와 구면 법선 전환을 확인했다. 이번 컨셉은 카메라 변경을 지시하지 않는다.
 
 시각 기준은 `hero-section-video/concept-design/usa-miniature.png`의 석재·벽돌·남색 금속·PNPLINE 청색·자연 수목·부드러운 주광이다. 항만이나 랜드마크를 이번 빈 공간으로 복제하지 않았다.

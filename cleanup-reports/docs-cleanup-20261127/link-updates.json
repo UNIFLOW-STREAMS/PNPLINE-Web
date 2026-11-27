@@ -1,0 +1,719 @@
+{
+  "modifiedFiles": [
+    {
+      "path": "DESIGN.md",
+      "beforeSha256": "9adb45ec70adb667fe767bc2b398f7ff9a1b88673f4f66a6bbc443bc5b62bfd2",
+      "afterSha256": "939980df3a7613abbcfc1ed9cf23e89a45f919f6033621df20d88a32bbf96d6f"
+    },
+    {
+      "path": "docs\\aliyun-oss-esa-fc-deployment-runbook.ko.md",
+      "beforeSha256": "c41287062c794b1bc9e278e1e5bd01d929d5d6d92f8b0b44670ca9cbc9898c37",
+      "afterSha256": "ec5b07a279b98125a30ed2580e03ed6a75bf841afa4ebe96b0b1bef3dcb4e2f9"
+    },
+    {
+      "path": "docs\\mvp-single-page-scope.md",
+      "beforeSha256": "36a9c77f69212c176e769ca3db649f2b8c499ff7fb84ff35b9d8f9d1540b7fbf",
+      "afterSha256": "0ac8f149f6bf5389b72d36e2d75c7af575ffc8e1c7956809d65f5a784b9f2158"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\chinese-localization-content-inventory.md",
+      "beforeSha256": "5d64ad4576408fe2874e13ccb5f41bf47e10246037b6ab2bdc80da5cf7506ff9",
+      "afterSha256": "5c92f13621b958b3f34f8474b193d88bb28f90e72198e2e50f333453ec195a5f"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\chinese-market-localization-seo-strategy.md",
+      "beforeSha256": "643f03f3b0164be4b9380b4ee19d391e3a5a875886eb2938d3180ddb782717fc",
+      "afterSha256": "5a8a7d9c220c8a863b5ef09255fbe5dc620fec6d67363c422c4b49bb6d197cbb"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-assets-interactions-2026-11-01.ko.md",
+      "beforeSha256": "2df645e27bb497c7dd7b24a30e83f1234d6466d08072f5ece0f6630c311d30a0",
+      "afterSha256": "013043e57127cbe6adafdeb4b99175b15edc7cd90ecf254d555cd3b5785a031e"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-cn-page-ia.md",
+      "beforeSha256": "a3ca7952f66c2eded389bce591fa8b6555ca571868a9b13a56cf913520b35f8f",
+      "afterSha256": "16faafa319c697ecf95a85f6504eeb044308c7aeba30aa4f482817a20bc7f3dd"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-cn-sitemap.md",
+      "beforeSha256": "5e009ba77ffc933ce7613e6a38f32a1ed71e498bf08b78eef8abbf3bc5cf574d",
+      "afterSha256": "e4235ae8ccddd06ec6165737fc975f9c6aa693dd3e1db35cfe457e096eb725cb"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-design-direction-2026-11-01.ko.md",
+      "beforeSha256": "114c376f3ef8cc2091c0c387e58332a919c99e5bc5c23d56eb50b6cfc7d32ce2",
+      "afterSha256": "8f4c7425f1ecb42902673ae7803258420836f71f2404a54e5f8ba6ff0b4b147b"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "beforeSha256": "e091ca93888a57ca811a9923826b14a115c7cb819edb4171608bcc8a2208290d",
+      "afterSha256": "32d0b3a4ec1e6059c8ad1962ff91f852e5faa918795ba5ed93390abd5deef6c1"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-design-plan.md",
+      "beforeSha256": "b5874878d659d245fdda6e5f1807139e2c273888c76574f8c0be2f96300dd26e",
+      "afterSha256": "66fd0424d02feb35cdc6b167515d832dfa23af25fad416aa6a618e76179c6bd1"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-single-page-section-plan-2026-11-01.ko.md",
+      "beforeSha256": "1d4f14fabd9f7a3c7b027b3659ae0d893c9e65b671e6c5c3c7e6d3e1ab9719ee",
+      "afterSha256": "415e3776a08645fac9e8ed9639048da3d99cf35c84b67c52914c4c2b0eecc5e6"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-v4-body-ux-writing-2026-11-02.ko.md",
+      "beforeSha256": "fd1e383f5bd99b744088a86e86af57e9f35b41ab6728b50b4da89bd91b858b2d",
+      "afterSha256": "c41f9ff40ab692f22b51bf2255e72af3c68c64e22c693ecc03b99e7d311d2cec"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\aliyun-provisioning\\cost-estimate.ko.md",
+      "beforeSha256": "ae4f551e5078f2732ab5db97a6f76e43dc34204aeaa4f83fd507a84693ce9bd5",
+      "afterSha256": "e6911ab7a68820c09ea1db14b19a6de59da56a2497dd6a01f6ff732509180c9c"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\plan\\issue-61-codex-work-order.md",
+      "beforeSha256": "2f856cab1dbde25b3a32895559118164bcdc721406161ebe985784f4612eb34a",
+      "afterSha256": "8262689ba4ff91916078363feef7e8f383c048f2edfdf07385c7fd8adec695b7"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\plan\\PNPLINE-issue-63-option-A-Codex-handoff.md",
+      "beforeSha256": "9a3e91296f717987a43e17109f5f0d3d1ea1f8d13baf1bf87d642ca0a48eb8c5",
+      "afterSha256": "e1c8b2bfff98d7bba667822282d45299da9ebbedcd3600267bacc2506841985c"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\plan\\issue-61-brand-miniature\\issue-61-codex-prompt.md",
+      "beforeSha256": "f898d67dbdcde123e510402a6fed2eb617754566cb6f88995b1acbdbaa0d1874",
+      "afterSha256": "ec2c8cad84ec4eb19155d1b8cd2a3e28688bb5d6bef5d74ac4f4fa3cd3615337"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\plan\\issue-61-brand-miniature\\README.md",
+      "beforeSha256": "38c682adef2d3ecb2dad7695bec56e92831adb0a4ab56939c6a0a4791491d6c6",
+      "afterSha256": "9b3e4bfa8916ebc5d0520d860745111492423920c0143d13208274925964d4d7"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-china-source-content\\pnpline-home-a-content-brief-v3.md",
+      "beforeSha256": "d6eb4b573021a5670c237610ad6621df52c186b69b85b08589a43cc68737ed14",
+      "afterSha256": "3b2f322e68fc7bad31d3a375509e0eb19a53e5dd656a9ec28dbd1a89601bb64c"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\README.md",
+      "beforeSha256": "6f31be5ad4591cb1e4345183ee118c1c64420bfa316350a8535f55c2fc856056",
+      "afterSha256": "eb0feb13d7da74af2de49a06faaed6fe69c98f5cfe6c8885bd1267bd8e116989"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\3PL.md",
+      "beforeSha256": "fb61edd1cfa7f0c8732d5f1410393d6f377426055133d49f192672655965431c",
+      "afterSha256": "e1ecc463dfc75a112ca4cecd9fe407e7bfe0a4f1d3bd5c07c3d9bb6cc854a0c8"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\about.md",
+      "beforeSha256": "edcfd24e20a7dc8b0962431f2d585a51da39b85faf3fce6090e32e4757cf98ae",
+      "afterSha256": "4d9bfd7a5734689a0776c008f4a0594cf2fc3753e2cc6ea4bc9b3da5c992fc2d"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\air.md",
+      "beforeSha256": "bce788aa1862091e18b314be53b198a7d822550b44dd6b64613c84e3e1130388",
+      "afterSha256": "59a43a06742d0bbf4ac3d5365161799b2ffef4ca83e10a8c8d698d654aab06a7"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\amazon.md",
+      "beforeSha256": "069c6733f64946778633342a0d9e56ca1161819cade91b3eb8ebe078554610bf",
+      "afterSha256": "1dcb32c0fa758ecbea43ca82d1a585b1dc8fed00f60935caba6d8aae120b0d31"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\b2c-express.md",
+      "beforeSha256": "e62416752cd8777c045025089db56d68eb2dbc61406e90150b0e1395128f4bd1",
+      "afterSha256": "43cc646f96214e0706a57667ad6023577e49d791424d37f5f4dfa7d749c6d00a"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\blog.md",
+      "beforeSha256": "82dbfa3e5a12c55f5c61c4eed8604a52c4fef1adcea99f49f3098344ccab5fa1",
+      "afterSha256": "1a5b3c293a033933d9998a8e6b4e77eb5d810499493e4d354cf8dca19449721b"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs-fda.md",
+      "beforeSha256": "fcf42468602dbaf4407ceb50acd90ac4cc8e9ad9181574d2ec015265aa51adf1",
+      "afterSha256": "01d3630894fd98ccfd6a8c471fc55d55e67a873768cee6f9440cc682ae058c67"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs-fta.md",
+      "beforeSha256": "5e2b8215271314ced91bb1c71c59ec4f1e1081be687d21e7e949813cadc2c136",
+      "afterSha256": "d4861f8cafa45ec5babd674e1a5259f72081b33f79f5e3cc2678ffba6e7038e4"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs-ior.md",
+      "beforeSha256": "77dc942e0649d3ab550ccd83f36aba066186a228d729c9a41f5e10bc20526f32",
+      "afterSha256": "b8f2bdfa1a0a142023325e8a36566c15c1912cf0e325a2928775af7b9d0b9d98"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs-tariff.md",
+      "beforeSha256": "17a6f6ecdc095dc45f38ae61550294fb1303e64059a7fe7b706240377a72c59f",
+      "afterSha256": "3f93ad557fe9609efd21fe2865e81c1257648ccf3b468c74b41be6003fcad53f"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs.md",
+      "beforeSha256": "ea511a12fd0c7be42513cb296e40d735612fb670ad9d444787f1879ddb210e33",
+      "afterSha256": "0b341a11b3555901f9f6d5bd96b6be9d1ed44d90d3dccd08cdb8ba490bbe3905"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\d2c.md",
+      "beforeSha256": "2a98d99483381835d52b86e5333d79b36ba4dc14d09d91f34740f923cb75f53a",
+      "afterSha256": "d30c365693aaff9b6aeae1732d30c27c2533ec02c665204c57624946a785c21f"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\home.md",
+      "beforeSha256": "0b45016a2ccccadffb9d6a2d9150164708e5af5a553b08b3148760ea29822576",
+      "afterSha256": "98679fde8b7dc0f3d1c0caceaccd9afa2f6ab07e11d1a2efd7e7665fb26b56ed"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\ocean.md",
+      "beforeSha256": "73be5248bb0ac2d5e635d84d30da93bd239616e043d655a898dccf8b42489a6e",
+      "afterSha256": "c531e54db04a6d09bd2d7da3fc21b67c19f7647e3c982e5935536242dca21bcc"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\pnpline-home-a-content-brief-v3.md",
+      "beforeSha256": "e3da7f40d84299ccfe548ac94dfe93cc0d489868f95c29d85c1a08217ae1e1c4",
+      "afterSha256": "59199850e6e571170cdfaa9652ce22d30504b04952d03f7d5222b5ba61b0f3d6"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\privacy.md",
+      "beforeSha256": "bdc5a7da4d358ba6fa178a770424a92a50f8125de9d0952332c9a2f04c2d1ffd",
+      "afterSha256": "2252c1d88dabe73575468ba4d5e0299219cd087bf418aa7fcc050ba10f76ff47"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\quote.md",
+      "beforeSha256": "288d9a3d256015c2c3342f2efebcc081a995399acc94923a527f71a86b98b97c",
+      "afterSha256": "73ea3fafa11353f2d4193970f01e971c8d4a73c133de064ef055fdf71ad81032"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\retail.md",
+      "beforeSha256": "48a6410204e536c2c2f331f122c3ae0d1c6db810c7c7edb67f360b7e8cd48b0c",
+      "afterSha256": "0363610da11563d8a341eca029329403eec1d828de306f5061083021f301f001"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\returns-recovery.md",
+      "beforeSha256": "1fc7752e7425a8fb370e86fd20eba589ab2c3aa82a32fd8dd67f4ef113c3a7f7",
+      "afterSha256": "7ce28a298e1fa85e4614d32a8a8a2ccecbdf0ce60f27bfc640e3c53d0ef9efb7"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\shopify.md",
+      "beforeSha256": "051ad1b522bdd8d1d2e8608c1855b59db8fe52c743f27114a40703003a2b7fe6",
+      "afterSha256": "b1a381c82698d0b503b8ea077e26b486c239ec3d8312637ceb948695efe19044"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\support.md",
+      "beforeSha256": "9306087f7462bbfb1ffed5a0c16552fda66f68b06daf25cc834bee12400c387f",
+      "afterSha256": "91c8adc3dac6d63456c33f92d6d46fc3c96c424858938c02da23f4f8f0ab1bbc"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\system-air.md",
+      "beforeSha256": "be7937afeb136c770083ec34c96573c780bde3c96da40ae2da5a164a6687b172",
+      "afterSha256": "3a6ebf4f1aef8c19ff4ca8c91642405d23df8803eb81d3c3601c8da5a56dae7a"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\system-ocean.md",
+      "beforeSha256": "1f983a0e5f0b56e1666b6f01cd94f545849396fa389dd64d9db40418bca3235e",
+      "afterSha256": "cd591a809c18f8a32ff97d74bf29f60d92d57d859afe36a1fe24a0bbca9d8ded"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\system-wms.md",
+      "beforeSha256": "f77b2d94877ca1ad3c9f1bd282edf47a8a320efa9581a9b61dd80909ac75f25d",
+      "afterSha256": "f1e479da5554dcee0f5184e11204d881243c809ca4f8c151c66cd848aef37c35"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\system.md",
+      "beforeSha256": "893916b5e6885940c9fa7cd2a3b3258e18e7f2d15fc9b965da5a14c8a1e73599",
+      "afterSha256": "1c2dbe93d228fe091ac40d03911ac4599e6ebbd7acbf361ef12ca9136621e8b9"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\tiktok.md",
+      "beforeSha256": "4befa145d0c03742ed9600cc9a2baf42d187fbd5635b8095960f31cc37fd0e65",
+      "afterSha256": "5e62d60a1e17d89906ebc4bc770af4f1fd7d71aea863607fcd0d68d7bb2f1f5b"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\transport.md",
+      "beforeSha256": "402679102092d1c5aa3b6d66df832dfcdc7e37965e6e3a6a6f7f2e7933c3cf88",
+      "afterSha256": "bf67d34e94ccf7865fdc7c564e37b90f8875a4cb6c42e848d1330f505c438442"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\design-system-v1.md",
+      "beforeSha256": "5b3d7cf7174ae7abc2ea9dd48ca4a62ec3cc5188d17c112376808011b1de13b6",
+      "afterSha256": "e65355cb803ba5d021d6118619765d433f781e1080a0fd155fac8a6c73e832fe"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\pnpline-cn-map.md",
+      "beforeSha256": "d373fb53561b62cd08763393e767a93162f8a331cbe97d3b1bcd720d7e8c006c",
+      "afterSha256": "f82189e8580a12e0ac80c8bcad1042ff6f8070528b1cde03a9b8767c730f188e"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "beforeSha256": "842919ed82bc059e6981ba400a6af8ab7743b47a76c5f0b6179e5553ad8e7caf",
+      "afterSha256": "42e4e35f19f04006d65fddc308e549d1638e3296d5541e833b25c41fedee38a8"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\brand-and-visual-evidence.md",
+      "beforeSha256": "c147e77509f452f959f17b93e20ceacd66d695bb37f7b57cef57d5bf2f049cef",
+      "afterSha256": "a21119177d4e10b904770140339cc0cc2ffafbf4162cc428903a67e714cd5ee8"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\content-and-evidence-approval.md",
+      "beforeSha256": "0c8ec58e67f78991230197daccf9d574f0bc524eda317c8ba7c2a5826afc3f3c",
+      "afterSha256": "2f07df06d2348f2a17592333ecd740ee5017093ba58e1ac8c64e376351b79023"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\production-spec-scope.md",
+      "beforeSha256": "209edcebcbfbd181b05872795ec06993d5f3c6c69b67ede58a12aeadf22672ea",
+      "afterSha256": "267534cd930ac6d6b67f24557aac4803683a8a0bebbebd26427d9a2792dd8a06"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\release-and-home-experience.md",
+      "beforeSha256": "ddc438940df43725a4edef459943361f34ec49725b2608409bfc90e7334336fc",
+      "afterSha256": "313170398814006fafd73d089f217e7d7cfa256da9132dd5eafb4764843e1402"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-art-direction.md",
+      "beforeSha256": "593cdd9569b4fef716a5bbe64970eda23e84c770020b3653f4730d6fdd88d6d7",
+      "afterSha256": "9174ac176ee07ecabae2ce6b5542ce7c636ab2770ee95986f91cb67a4e200fc8"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-camera-and-journey.md",
+      "beforeSha256": "6716e1613df1a95639a851bd979a6541944d76cc7ba98b7da1aa254cb0204824",
+      "afterSha256": "23ec6f97bfcb56a295e0aad210334feeb9e67fae34997ffba310ddd0ca46f699"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-concept-key-visual-and-style-guide.md",
+      "beforeSha256": "4e3928d6ac5e829e54b42db756ae718954256cae2cc2332b3e1957f41d9dc3c3",
+      "afterSha256": "4974b5079ac044fc31ddcb2c54905c47f9714bea72a8eb4f4f50f134c44c8ef5"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-media-delivery-spec.md",
+      "beforeSha256": "09e9f656761da4d6f0c80971e41260342a89059457174b191b45b122a6bbdac6",
+      "afterSha256": "04d91046fd09cb0fe6248fbd27e1b45783475941216ace351accb9581f96d873"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-mobile-and-budget.md",
+      "beforeSha256": "a8f4eac51b4ad03f279e910887d4e0d429780e6e02c2a9dbc2ee0491f33e6400",
+      "afterSha256": "06293a6fe993ad307b313df0f27410a7a7e39b6fc3e133f14d306f8792bded97"
+    },
+    {
+      "path": "docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\technical-delivery-architecture.md",
+      "beforeSha256": "17002e5998f728d0177dba98eb77e1d47c7dc1bec599f71dfc488206cc1f6fc1",
+      "afterSha256": "3f3fdc22ac1ef08e8f214856d95caafb270a27112041d415ef4ac813566cd980"
+    },
+    {
+      "path": "docs\\pnpline-china-source-content\\pnpline-landing-mvp-copy-v4-handoff.md",
+      "beforeSha256": "5e53d419eef0b2db11ac55de1ce4ced182cd0b74dd2d7222740bb8713bcd2fde",
+      "afterSha256": "a20dfa9a5b4edc14296f778cbb08fa21d80c6d91bd7a62229e5da9f43f3dc858"
+    },
+    {
+      "path": "hero-section-video\\concept-design\\us-dispatch-campus-v001\\README.md",
+      "beforeSha256": "14f629a30b4f1fe40fd5eafdd7162ae3ac3a57c65bb3e4c8c6d992cf19fb5dbd",
+      "afterSha256": "78f4754f537db79b821dc39e300c9c6cd65d497b8b59908516a3579018a041c5"
+    },
+    {
+      "path": "docs\\mvp-page-disposition.json",
+      "beforeSha256": "54f6da6b3526f7edb257085abe6c939351e35aa6614f945d21eb1a367d2a24a7",
+      "afterSha256": "e0e1fd399cee4e6d93b49ec996a9b199bda8bbbb69066f57b8fc2659173a56ec"
+    }
+  ],
+  "validLocalLinksChecked": 111,
+  "existingMissingLinks": [
+    {
+      "document": "DESIGN.md",
+      "target": "output/landing-reference-v5/README.md"
+    },
+    {
+      "document": "DESIGN.md",
+      "target": "output/landing-reference-v5/QA.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-assets-interactions-2026-11-01.ko.md",
+      "target": "../output/landing-reference-v5/README.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-assets-interactions-2026-11-01.ko.md",
+      "target": "../output/landing-reference-v5/QA.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-design-direction-2026-11-01.ko.md",
+      "target": "../output/landing-reference-v5/README.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-design-direction-2026-11-01.ko.md",
+      "target": "../output/landing-reference-v5/QA.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/landing.tsx#L19"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/landing.tsx#L56"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L268"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L50"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L99"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L156"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L232"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L271"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.css#L24"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L215"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L285"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/import-alternative.tsx#L9"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/import-alternative.tsx#L49"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/system-connections.tsx#L9"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/system-connections.tsx#L39"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/system-connections.css#L13"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.css#L1"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.css#L12"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.css#L35"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.tsx#L25"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.tsx#L10"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.css#L7"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.css#L19"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.css#L43"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/warehouse-workflow.tsx#L13"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/warehouse-workflow.css#L9"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/warehouse-workflow.css#L45"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/system-requirements.tsx#L4"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/system-connections.tsx#L39"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/consultation-process.tsx#L10"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/consultation-process.tsx#L57"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/consultation-process.css#L40"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/pricing-details.tsx#L10"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/pricing-details.tsx#L41"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/globals.css#L9"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/pricing-details.tsx#L17"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/pricing-details.tsx#L43"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/faq-data.ts#L18"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/faq-topics.tsx#L52"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/page.tsx#L21"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.tsx#L52"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.css#L41"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.css#L57"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.tsx#L19"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.tsx#L33"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.tsx#L63"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/privacy/page.tsx#L2"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/landing.tsx#L72"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.tsx#L63"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/privacy/page.tsx#L2"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.css#L44"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L219"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L258"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L297"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/system-connections.tsx#L24"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/customer-types.tsx#L30"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/system-connections.tsx#L47"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/pricing-details.tsx#L49"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.tsx#L53"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/motion.tsx#L32"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L63"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/service-details.tsx#L96"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/faq-topics.tsx#L19"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/faq-topics.tsx#L46"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/consultation-process.tsx#L31"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/consultation-process.tsx#L57"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.tsx#L30"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/quote-inquiry.css#L30"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/globals.css#L4"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/globals.css#L10"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/layout.tsx#L17"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/warehouse-workflow.tsx#L15"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/system-requirements.tsx#L4"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/faq-data.ts#L36"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/faq-data.ts#L100"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+      "target": "file:///C:/Users/KIM TAEHYUNG/.codex/visualizations/2026/11/01/01a19616-7090-7b72-86b1-f85ae4da029a/pnpline-web/app/page.tsx#L21"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-single-page-section-plan-2026-11-01.ko.md",
+      "target": "../output/landing-reference-v5/README.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\pnpline-single-page-section-plan-2026-11-01.ko.md",
+      "target": "../output/landing-reference-v5/QA.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\design-system-v1.md",
+      "target": "../../output/design-concept-v1/design-tokens.css"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/continuity-v2/manifest.json"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/continuity-v2/README.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/continuity-v2/qa/browser-results.json"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/data/assets.json"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/qa/validation.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/data/issue-snapshot.json"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/qa/decision-sync-draft.md"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/data/logo-placements.json"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/data/storyboard.json"
+    },
+    {
+      "document": "docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+      "target": "../../output/scroll-world-concept-v1/qa/pilot-checklist.md"
+    },
+    {
+      "document": "hero-section-video\\storyboard\\s5-sync-v001\\README.md",
+      "target": "../../blockout/full-layout-master-v001/README.md"
+    },
+    {
+      "document": "hero-section-video\\storyboard\\s5-sync-v001\\report.md",
+      "target": "../../blockout/full-layout-master-v001/README.md"
+    },
+    {
+      "document": "hero-section-video\\storyboard\\s5-sync-v002\\README.md",
+      "target": "review/final-contact.png"
+    },
+    {
+      "document": "hero-section-video\\storyboard\\s5-sync-v002\\README.md",
+      "target": "review/structure-comparison.png"
+    }
+  ],
+  "newMissingLinks": []
+}

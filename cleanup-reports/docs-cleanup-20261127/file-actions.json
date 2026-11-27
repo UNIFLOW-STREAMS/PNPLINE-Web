@@ -1,0 +1,1073 @@
+[
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-oss-esa-fc-deployment-runbook.ko.md",
+    "destinationPath": null,
+    "disposition": "유지 및 갱신",
+    "bytes": 38774,
+    "originalSha256": "C41287062C794B1BC9E278E1E5BD01D929D5D6D92F8B0B44670CA9CBC9898C37"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\cost-estimate.ko.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\cost-estimate.ko.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 6288,
+    "originalSha256": "AE4F551E5078F2732AB5DB97A6F76E43DC34204AEAA4F83FD507A84693CE9BD5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\esa-dns-verification-failed.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\esa-dns-verification-failed.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 72321,
+    "originalSha256": "E82AE8E1E96F259256824C25B44EDD622BF6BBAB6786658328355D7B00ED8E5A"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\esa-payment-success.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\esa-payment-success.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 52390,
+    "originalSha256": "DE1BE6C9F13232D7A3942EEECEA7CDDEBC7C8CCB2E1A4119AF4BB9BB7080763A"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\esa-preview-origin-record.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\esa-preview-origin-record.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 87388,
+    "originalSha256": "12632C16FEC2D1B138444633639DB99B3DEACA3C41260ACCC2DBEDBE8D6B9A8A"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\esa-preview-quote.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\esa-preview-quote.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 101571,
+    "originalSha256": "F8B567024B8F3846AD0094535B701FA2BB1EFE892A0B5EE840D598315CC8F53B"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\esa-preview-rewrite-rules.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\esa-preview-rewrite-rules.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 73414,
+    "originalSha256": "91740ABFFD7B0384EF5AD9F073D13D747DBD6432FA20AA42FB10E983C643D064"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\esa-private-origin-authorization.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\esa-private-origin-authorization.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 63625,
+    "originalSha256": "26BC4D7B73C0C4167939849614204196895924C96D1EBA380BB72A8735A0A97F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\oss-activation-terms.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\oss-activation-terms.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 36939,
+    "originalSha256": "08208BB70EC3C7B3D566D3A3FE6B915FC08A5462F1C7F56E11838AB26C60D3DA"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\oss-bucket-created.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\oss-bucket-created.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 67802,
+    "originalSha256": "B5798112E509932755AD099FC0C9438AAEC104439A686970FC6B53FD72EEC447"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\oss-preview-final-upload.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\oss-preview-final-upload.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 88133,
+    "originalSha256": "E00280DC09FDE6C2AAB5A728A319F88670F76875624354906233B566F9431194"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\aliyun-provisioning\\resource-group.jpg",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\aliyun-provisioning\\resource-group.jpg",
+    "disposition": "과거 자료 보관",
+    "bytes": 78156,
+    "originalSha256": "59CC3CFCD3113398DEDF989B19E7F2AD342517C7294AB3912F933FD426891E1B"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\brand-and-trademark\\BrandAuthorizationLetter_Aliyun.docx",
+    "destinationPath": null,
+    "disposition": "유지",
+    "bytes": 22622,
+    "originalSha256": "0F180EBE74E72EDB525378FDC6A7A46F545997F08354924EE1546A88F3B88334"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\brand-and-trademark\\BrandAuthorizationLetter_Baidu.docx",
+    "destinationPath": null,
+    "disposition": "유지",
+    "bytes": 22563,
+    "originalSha256": "0BC5A0BDD58D140E46D26B643FF90C4C8AFA7E5B2BDF5E2847CCC4F16238530E"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\brand-and-trademark\\PNPLINE_US_Trademark_Registration_Certificate_7105097.pdf",
+    "destinationPath": null,
+    "disposition": "유지",
+    "bytes": 501497,
+    "originalSha256": "5D7CCB6D9EA1C62788EB29CD9606D9E9C3806C9F58F3BB09ACD7EB758D591FB3"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\chinese-localization-content-inventory.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\chinese-localization-content-inventory.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 10752,
+    "originalSha256": "5D64AD4576408FE2874E13CCB5F41BF47E10246037B6AB2BDC80DA5CF7506FF9"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\chinese-market-localization-seo-strategy.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\chinese-market-localization-seo-strategy.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 12726,
+    "originalSha256": "643F03F3B0164BE4B9380B4EE19D391E3A5A875886EB2938D3180DDB782717FC"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\generated-artifacts-policy.ko.md",
+    "destinationPath": null,
+    "disposition": "유지 및 갱신",
+    "bytes": 1203,
+    "originalSha256": "15630D3C149EF02E4598B79B5ADB82EEEAB1CCDB89EDF4D7A4B5BE88FE34A36F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\mvp-issue-body-updates.json",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 197258,
+    "originalSha256": "98257EC6A4FFF0F12E076C27E187E24DD341A59CECDB4D2EDD35ACE515D589E1"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\mvp-issue-sync-2026-10-31.json",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 17245,
+    "originalSha256": "2D91D13A8C17237E01AA6EFA76BF4885C90F4ED4DD0BDF5AE3042CC013C362F4"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\mvp-page-disposition.json",
+    "destinationPath": null,
+    "disposition": "유지",
+    "bytes": 11607,
+    "originalSha256": "54F6DA6B3526F7EDB257085ABE6C939351E35AA6614F945D21EB1A367D2A24A7"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\mvp-single-page-scope.md",
+    "destinationPath": null,
+    "disposition": "유지",
+    "bytes": 17331,
+    "originalSha256": "36A9C77F69212C176E769CA3DB649F2B8C499FF7FB84FF35B9D8F9D1540B7FBF"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\plan\\issue-61-brand-miniature\\INPUT-ASSETS.json",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\plan\\issue-61-brand-miniature\\INPUT-ASSETS.json",
+    "disposition": "과거 자료 보관",
+    "bytes": 2021,
+    "originalSha256": "B77DF66FF58D371D324370B8415B4F36E5412DD42F88146A809C85DC2F97F0A3"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\plan\\issue-61-brand-miniature\\issue-61-codex-prompt.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\plan\\issue-61-brand-miniature\\issue-61-codex-prompt.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 49054,
+    "originalSha256": "F898D67DBDCDE123E510402A6FED2EB617754566CB6F88995B1ACBDBAA0D1874"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\plan\\issue-61-brand-miniature\\README.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\plan\\issue-61-brand-miniature\\README.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 1886,
+    "originalSha256": "38C682ADEF2D3ECB2DAD7695BEC56E92831ADB0A4AB56939C6A0A4791491D6C6"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\plan\\issue-61-brand-miniature\\references\\brand-miniature-style-b.png",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\plan\\issue-61-brand-miniature\\references\\brand-miniature-style-b.png",
+    "disposition": "과거 자료 보관",
+    "bytes": 3478618,
+    "originalSha256": "E078A3E4FFDB9EAAA5F62EC5427037C3297C1A34CA3BCC8B91F0A7033D442221"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\plan\\issue-61-brand-miniature\\references\\PNP-LINE.webp",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\plan\\issue-61-brand-miniature\\references\\PNP-LINE.webp",
+    "disposition": "과거 자료 보관",
+    "bytes": 5832,
+    "originalSha256": "051A5181409BA202F6CBFE7D967582016413D57CF9C2B1A9665EAFFE1A2A843C"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\plan\\issue-61-brand-miniature-handoff.zip",
+    "destinationPath": null,
+    "disposition": "중복 삭제 후보",
+    "bytes": 3506236,
+    "originalSha256": "D3BA54BA49F54692E950BD8F37B00629B65D26815FF6831C6C2D9FF7F4473B20"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\plan\\issue-61-codex-work-order.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\plan\\issue-61-codex-work-order.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 22343,
+    "originalSha256": "2F856CAB1DBDE25B3A32895559118164BCDC721406161EBE985784F4612EB34A"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\plan\\PNPLINE-issue-63-option-A-Codex-handoff.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\plan\\PNPLINE-issue-63-option-A-Codex-handoff.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 37935,
+    "originalSha256": "9A3E91296F717987A43E17109F5F0D3D1EA1F8D13BAF1BF87D642CA0A48EB8C5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-assets-interactions-2026-11-01.ko.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-assets-interactions-2026-11-01.ko.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 20821,
+    "originalSha256": "2DF645E27BB497C7DD7B24A30E83F1234D6466D08072F5ECE0F6630C311D30A0"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-china-source-content\\pnpline-home-a-content-brief-v3.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-china-source-content\\pnpline-home-a-content-brief-v3.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 43514,
+    "originalSha256": "D6EB4B573021A5670C237610AD6621DF52C186B69B85B08589A43CC68737ED14"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-china-source-content\\pnpline-landing-mvp-copy-v4-handoff.md",
+    "destinationPath": null,
+    "disposition": "유지",
+    "bytes": 10818,
+    "originalSha256": "5E53D419EEF0B2DB11AC55DE1CE4CED182CD0B74DD2D7222740BB8713BCD2FDE"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-china-source-content\\pnpline-landing-mvp-copy-v4.ko.md",
+    "destinationPath": null,
+    "disposition": "유지",
+    "bytes": 10476,
+    "originalSha256": "F181122EA8FA2ADCF2B6E944FFA1A577B01FC1573048F3439D2E3CF43EE31DEA"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-china-source-content\\pnpline-landing-mvp-copy-v4.zh-CN.md",
+    "destinationPath": null,
+    "disposition": "유지",
+    "bytes": 7935,
+    "originalSha256": "644A6959C7949E5F3A5205FD14B26365F6ADC0827DA9717850F194D41425694A"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-cn-page-ia.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-cn-page-ia.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 43266,
+    "originalSha256": "A3CA7952F66C2EDED389BCE591FA8B6555CA571868A9B13A56CF913520B35F8F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-cn-plan_1.docx",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-cn-plan_1.docx",
+    "disposition": "과거 자료 보관",
+    "bytes": 44975,
+    "originalSha256": "8B07BEA08B4236D44ECF295899EDD7853B02FAE99CE14B30E386C14AA4A5E0F7"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-cn-sitemap.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-cn-sitemap.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 8718,
+    "originalSha256": "5E009BA77FFC933CE7613E6A38F32A1ED71E498BF08B78EEF8ABBF3BC5CF574D"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\desktop-customers.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 163820,
+    "originalSha256": "02B87D37823A1FFA18B3530F59D55C3E0B3D9FE1E12457BADAAE85FDED90738B"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\desktop-freight.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 102013,
+    "originalSha256": "BDF620273CEF1652C88BE4B5600AD7789AC908038DFBEEF05B17A4124B03B7BD"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\mobile-freight.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 32586,
+    "originalSha256": "7A7FC7D33CE4DDE2CE5484C1A0C4FDB533492AB8C2E09395977E1DD8E8089397"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\mobile-pricing.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 31491,
+    "originalSha256": "65E2670F947D2319BEC2483F1BE76C92B7FCA41230B5CA5A956903D6FCF21DB9"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\mobile-process.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 43115,
+    "originalSha256": "1BC9FF56865200FDC04D370F5D7B0A4205308156EC148AA0B0B4C6D22809C835"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\mobile-quote.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 42778,
+    "originalSha256": "240A43326FE46377C071F9FB23CDE9B7BE3AD0896209B15584FB4F70D40A5F3C"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\navigation-desktop.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 184582,
+    "originalSha256": "74C6129B3FD4FE227D81D60004C927AC16B725612CECF22EE6454A473B00A002"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\navigation-mobile.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 34908,
+    "originalSha256": "25822B1F2746CF220B5AF91290DC6255036AC04BD33DED27D6EDF390831B4C0F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\tablet-customers.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 97188,
+    "originalSha256": "F289C805633E8F3010E7A8520B1E23037894EA0CB215D91659AAD40932385B1B"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-fixes-20261102\\tablet-pricing.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 62605,
+    "originalSha256": "95D735D3E7F81962F7EDB711D1D667AE7ED859F3C8F0AD6B13FCA227C01FC7E1"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d01-services.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 106294,
+    "originalSha256": "C1AC7E91D0DE6C1BC136252EE3D6FB3E8E20EEA0B31802A53273C25F4DF664FC"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d02-freight.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 90071,
+    "originalSha256": "8B28D82EA8CFDB8CAC2C25CA0C2FE85A3EA7CB93EDA01A2F7B6727D9F198C8FE"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d03-fulfillment.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 119058,
+    "originalSha256": "57E0E63B208527DD3C1AAD0F518BD1101C064B3C8818162474714781D71D0EFB"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d04-returns.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 147397,
+    "originalSha256": "6C98F2E13A10E139B493662D4DAF94431A713406AFD24DF23D76070C82D8D689"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d05-import.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 128539,
+    "originalSha256": "F5F19D7329955E1C3C8CE5852F6E66ADDA480BAC93967820FC82027072BC7BC6"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d06-erp.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 138794,
+    "originalSha256": "6A1A11ADC8B48418848626018BE1AF58AAB53CEBA7019A8E5E2AD03F5EB43D0C"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d07-customers.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 171986,
+    "originalSha256": "0BE69088D735DC9D3B7FBCF4CBEE9D4C78F70480C00681F35513ABBC107EABF4"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d08-warehouse.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 185600,
+    "originalSha256": "E434D03AE92234BEC4910408AA8B30DA09BD9215806712697F82325DB9B57C28"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d09-systems.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 104306,
+    "originalSha256": "BD1A4A730824D64F38007F954FD44251D9F1C8B0854BFD4A946316C2BC9F2A91"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d10-process.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 145066,
+    "originalSha256": "5C58B953363652AD1DFD91DD8F364CC6EC996AACC03F2CAFEF93F22F1DA755C5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d11-pricing.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 98345,
+    "originalSha256": "143DDA868F50B2B1991A7DD2D1D6DEF5C50D60B99D2D92447068EFAF0E8EFFDA"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d12-pricing-import.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 95007,
+    "originalSha256": "A9F774F836609F4B8F3E52793593ED004FF5D678188DD1F0AF482D8B6D3353AD"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d13-pricing-conditions.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 92690,
+    "originalSha256": "6D8422B96DF052A1561D6467460267A667AAF4C600436AB67748844F071E7447"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d14-faq.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 101505,
+    "originalSha256": "0FEF6FEEAE668AD2C797E18EB39754A8AF4A0A3994A5935067E6E2FE3E9623AA"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d15-quote-empty.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 133880,
+    "originalSha256": "4AE4BF383688155DA00B89A126CC58D9C0A37EE3F3DA14BF12349D2B3197EB9E"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d16-footer.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 95489,
+    "originalSha256": "A38A472BF654154E37B0B0277940FA01C8C4DDAD23A605CE0A3D5AA35D2CEED1"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d17-customer-heading.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 179107,
+    "originalSha256": "3C0E5F0A451BD41259A1BD31B7B73DD7347B33BE6A6FD2149E82A5C99179BA01"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d18-freight-compare.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 107315,
+    "originalSha256": "2E0CE9B30E4742F88ED91514FD25604B7A958882A279F0733B064A8EBC08F4F5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d19-privacy.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 82941,
+    "originalSha256": "C8B664A2C88E2B714FF1119116C242E8E16E5AC904BBF94839EE012E638AC148"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d20-quote-preview.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 108404,
+    "originalSha256": "1588D4E43203B906465AF3451EC3E1B4FE948A0372C85511C74BA4849FBFACD8"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d21-b2b-line.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 171737,
+    "originalSha256": "44200B064CA1BAAD579B91625411008998284CA713ADABC6971CF2AAD3CB63FD"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d22-freight-conflict.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 101243,
+    "originalSha256": "80D641A948A9A6D202D87583CA9CC464DBBA3C4986DA55AFECDBCBD723E1FCD0"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\d23-compare-opens-away.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 140725,
+    "originalSha256": "165FD3479D0F429DBE9DE71C21EAD6F56EFA7CFEFDD070081312607B0311B193"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m01-services.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 34025,
+    "originalSha256": "2A31D035CA9C4673C8D9AE048368A3224047615502104C9B8A32B8C1C2DB8844"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m02-freight.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 34923,
+    "originalSha256": "9652567072267ECB978E40BDA9BCDB94266D210B08A3720077C7C7098D512838"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m03-outbound.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 42755,
+    "originalSha256": "4F69BCDC98E69EA1C6119944AA52C6D008649974FEDBA13906B762EF4DE784F5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m04-import.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 44302,
+    "originalSha256": "AFDAEBC1CFC7EF3390C3E6304E8B83C400AF0A6773FF125BE39B49AB85103433"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m05-connections.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 48867,
+    "originalSha256": "B7E6FDD9641CAF54CF67A6B23F218CA7355C2CE5F0132CF5E7C9F9BE18686DF5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m06-customers.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 47143,
+    "originalSha256": "FBCFCC05331420614E33C73EF8200F3C32E0BA3D3EC1669AB36D24B0E1588D51"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m07-warehouse.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 51555,
+    "originalSha256": "8FA8B9BCE21F7CD67EE22A2BEC96EE3E6A7898E56068ADB2F909207C967BF240"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m08-system-requirements.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 36014,
+    "originalSha256": "6DB748759C2FE5324527A39DEA395229ADA90BD29EA09F99211CB5508F2D742F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m09-process.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 45246,
+    "originalSha256": "36D27FFA0BEB8580C55A6E5ADEDB8EFE3FE742086E70305ABB0AD0DFEAB62986"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m10-pricing.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 23739,
+    "originalSha256": "9C5292B7E79B92B886C5B53D4E21BFA9FC05BFA0DBF04F8432FF38721E9A1B2F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m11-pricing-import.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 36935,
+    "originalSha256": "4E32F41399C740160601C652E4FE59B5E411A1A1C90BF1E7B97B8101029BF378"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m12-pricing-cond.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 43975,
+    "originalSha256": "CEEBE5EB67C2454838C343F0434836335DBEC62CEA413340383EFF1DE8E8C363"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m13-faq.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 37300,
+    "originalSha256": "0A25CAF2E7BEB5359CFEB9D6C143C67D6CFE559286AE6221700BEF3E8C79B0B7"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m14-quote-top.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 35757,
+    "originalSha256": "7669EB8225C282D13060E88C59C6B103EB10010DC4DFCA14BF8D19E0B8F3541D"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m15-quote-validation.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 45054,
+    "originalSha256": "D52378F098177A0EC93D13428953291B5893E20C0F26496C58E63655F15D492F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m16-footer.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 26210,
+    "originalSha256": "169DB34EE206E9A3F0921F5B6D7FE7DBCD88263042EFCE32760F59FA5F26DA3D"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m17-footer-distribution.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 37349,
+    "originalSha256": "58AC13115B129C5AE588CF4191E1C456AFB5ADA4C61798CD5B699B09840969B8"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m18-faq-keyboard.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 39583,
+    "originalSha256": "481A62882E858D15E2A3B1E20549E87E9B94DA9CDF887744B7D029F9DCE5D61D"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m19-freight-scrolled.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 40425,
+    "originalSha256": "8DC63B0568399E137F83768C863F10A3AE514159D8E1DEE920683BF0C44495C6"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\m20-erp.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 45450,
+    "originalSha256": "75DA9BFE018E636E93525D64613263B55BB99229D5FFBC39B11414AE952F4D4B"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t01-quote.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 83533,
+    "originalSha256": "52CD7D20F33ABF8009CC2C1CEDE8D98FB48B3AE4B5E6BA0D0246EC25344757FB"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t02-pricing-import.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 77109,
+    "originalSha256": "D28EE711899A95F7E5CE3BDB86AA6873819A9F899E54AB67465D65000858663D"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t03-warehouse.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 118990,
+    "originalSha256": "94FF623AAFA60F105C580F4589A147DD37A95C21B5436582DFF8BA76954D3FD5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t04-customers.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 93300,
+    "originalSha256": "2E6576C48B82DBDCE8EEA2F4862EA9C2A7E12C37BE95F9F58E7604C07953B68E"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t05-freight.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 67763,
+    "originalSha256": "275BD9381C79D40A2F74A2AF7A2C09E23E6F46F38772E419B420133A168BC218"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t06-faq.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 87152,
+    "originalSha256": "59B694AA99D2978883CB065D45DD206D19EE293927A7127AF75750B193928AD6"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t07-services.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 64239,
+    "originalSha256": "46F071EE3E4345857B5FABC5F7713BA22273583836E1EFEBF99B175B4239BEA5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t08-outbound.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 74895,
+    "originalSha256": "A6B17B43E0D394D08F7B8E23EBE5C6716C146610D775D9DD57D44DFB5AF1973A"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t09-import.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 99131,
+    "originalSha256": "838118F0DAEBAC66EC0F81A18CE39B611A71D78D9895C168F2E5AFF34F6F4F0B"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t10-connections.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 94538,
+    "originalSha256": "E9E01125BB1673EE916F483B977A1877C445F5CBE32FC7F279F079C9F00FB512"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t11-system-requirements.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 72713,
+    "originalSha256": "EFE257C7BFD362F1BC82CD1D1F80B8D18781C356E75B0C1040FF5FF64A76A6FA"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t12-process.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 96415,
+    "originalSha256": "DF08BAE17E366B986CB18E387F884A81719F675D2ECF39900E78B5B5B4FD3CC5"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t13-pricing.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 74088,
+    "originalSha256": "1852511B4EC0EFF52B44A717F839161531417244CCC6701EE6F80D97E4F80FB0"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t14-pricing-conditions.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 80191,
+    "originalSha256": "5180876980A79C6CEB1CB8774296A872945644C67E4E4125D1F095960598C7BE"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-critique-screens-20261102\\t15-footer.png",
+    "destinationPath": null,
+    "disposition": "정리 후보",
+    "bytes": 63346,
+    "originalSha256": "FC13932A5BE3D60D5A6AAD5CA8CEB27F73D3576B8EDACD441D8C666457509279"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-design-direction-2026-11-01.ko.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-design-direction-2026-11-01.ko.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 22299,
+    "originalSha256": "114C376F3EF8CC2091C0C387E58332A919C99E5BC5C23D56EB50B6CFC7D32CE2"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-generation-budget-2026-11-01.json",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-generation-budget-2026-11-01.json",
+    "disposition": "과거 자료 보관",
+    "bytes": 2456,
+    "originalSha256": "79BCFA4345094C82D4CA7AD41F465248052877401B51DD5F7C4BEEDB227FA007"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-impeccable-critique-2026-11-02.ko.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-impeccable-critique-2026-11-02.ko.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 48332,
+    "originalSha256": "E091CA93888A57CA811A9923826B14A115C7CB819EDB4171608BCC8A2208290D"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-impeccable-design-plan.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-impeccable-design-plan.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 7068,
+    "originalSha256": "B5874878D659D245FDDA6E5F1807139E2C273888C76574F8C0BE2F96300DD26E"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\3PL.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\3PL.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 12337,
+    "originalSha256": "FB61EDD1CFA7F0C8732D5F1410393D6F377426055133D49F192672655965431C"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\about.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\about.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 8705,
+    "originalSha256": "EDCFD24E20A7DC8B0962431F2D585A51DA39B85FAF3FCE6090E32E4757CF98AE"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\air.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\air.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11436,
+    "originalSha256": "BCE788AA1862091E18B314BE53B198A7D822550B44DD6B64613C84E3E1130388"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\amazon.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\amazon.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11094,
+    "originalSha256": "069C6733F64946778633342A0D9E56CA1161819CADE91B3EB8EBE078554610BF"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\b2c-express.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\b2c-express.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11900,
+    "originalSha256": "E62416752CD8777C045025089DB56D68EB2DBC61406E90150B0E1395128F4BD1"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\blog.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\blog.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 3443,
+    "originalSha256": "82DBFA3E5A12C55F5C61C4EED8604A52C4FEF1ADCEA99F49F3098344CCAB5FA1"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\customs-fda.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs-fda.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 13375,
+    "originalSha256": "FCF42468602DBAF4407CEB50ACD90AC4CC8E9AD9181574D2EC015265AA51ADF1"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\customs-fta.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs-fta.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 10261,
+    "originalSha256": "5E2B8215271314CED91BB1C71C59EC4F1E1081BE687D21E7E949813CADC2C136"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\customs-ior.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs-ior.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11475,
+    "originalSha256": "77DC942E0649D3AB550CCD83F36ABA066186A228D729C9A41F5E10BC20526F32"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\customs-tariff.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs-tariff.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 14751,
+    "originalSha256": "17A6F6ECDC095DC45F38AE61550294FB1303E64059A7FE7B706240377A72C59F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\customs.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\customs.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11502,
+    "originalSha256": "EA511A12FD0C7BE42513CB296E40D735612FB670AD9D444787F1879DDB210E33"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\d2c.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\d2c.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11768,
+    "originalSha256": "2A98D99483381835D52B86E5333D79B36BA4DC14D09D91F34740F923CB75F53A"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\home.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\home.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 9294,
+    "originalSha256": "0B45016A2CCCCADFFB9D6A2D9150164708E5AF5A553B08B3148760EA29822576"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\ocean.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\ocean.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 7061,
+    "originalSha256": "73BE5248BB0AC2D5E635D84D30DA93BD239616E043D655A898DCCF8B42489A6E"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\pnpline-home-a-content-brief-v3.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\pnpline-home-a-content-brief-v3.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 42127,
+    "originalSha256": "E3DA7F40D84299CCFE548AC94DFE93CC0D489868F95C29D85C1A08217AE1E1C4"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\privacy.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\privacy.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11736,
+    "originalSha256": "BDC5A7DA4D358BA6FA178A770424A92A50F8125DE9D0952332C9A2F04C2D1FFD"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\quote.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\quote.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 9009,
+    "originalSha256": "288D9A3D256015C2C3342F2EFEBCC081A995399ACC94923A527F71A86B98B97C"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\retail.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\retail.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11633,
+    "originalSha256": "48A6410204E536C2C2F331F122C3AE0D1C6DB810C7C7EDB67F360B7E8CD48B0C"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\returns-recovery.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\returns-recovery.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 8942,
+    "originalSha256": "1FC7752E7425A8FB370E86FD20EBA589AB2C3AA82A32FD8DD67F4EF113C3A7F7"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\shopify.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\shopify.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 10670,
+    "originalSha256": "051AD1B522BDD8D1D2E8608C1855B59DB8FE52C743F27114A40703003A2B7FE6"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\support.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\support.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 31900,
+    "originalSha256": "9306087F7462BBFB1FFED5A0C16552FDA66F68B06DAF25CC834BEE12400C387F"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\system-air.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\system-air.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 5244,
+    "originalSha256": "BE7937AFEB136C770083EC34C96573C780BDE3C96DA40AE2DA5A164A6687B172"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\system-ocean.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\system-ocean.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 5441,
+    "originalSha256": "1F983A0E5F0B56E1666B6F01CD94F545849396FA389DD64D9DB40418BCA3235E"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\system-wms.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\system-wms.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 5253,
+    "originalSha256": "F77B2D94877CA1AD3C9F1BD282EDF47A8A320EFA9581A9B61DD80909AC75F25D"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\system.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\system.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 3967,
+    "originalSha256": "893916B5E6885940C9FA7CD2A3B3258E18E7F2D15FC9B965DA5A14C8A1E73599"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\tiktok.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\tiktok.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11177,
+    "originalSha256": "4BEFA145D0C03742ED9600CC9A2BAF42D187FBD5635B8095960F31CC37FD0E65"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\pages\\transport.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\pages\\transport.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 6447,
+    "originalSha256": "402679102092D1C5AA3B6D66DF832DFCDC7E37965E6E3A6A6F7F2E7933C3CF88"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-korea-source-content\\README.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-korea-source-content\\README.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 4274,
+    "originalSha256": "6F31BE5AD4591CB1E4345183EE118C1C64420BFA316350A8535F55C2FC856056"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-single-page-section-plan-2026-11-01.ko.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-single-page-section-plan-2026-11-01.ko.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 26174,
+    "originalSha256": "1D4F14FABD9F7A3C7B027B3659AE0D893C9E65B671E6C5C3C7E6D3E1AB9719EE"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\pnpline-v4-body-ux-writing-2026-11-02.ko.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\pnpline-v4-body-ux-writing-2026-11-02.ko.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 5428,
+    "originalSha256": "FD1E383F5BD99B744088A86E86AF57E9F35B41AB6728B50B4DA89BD91B858B2D"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\design-system-v1.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\design-system-v1.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 11058,
+    "originalSha256": "5B3D7CF7174AE7ABC2EA9DD48CA4A62EC3CC5188D17C112376808011B1DE13B6"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\pnpline-cn-map.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\pnpline-cn-map.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 10844,
+    "originalSha256": "D373FB53561B62CD08763393E767A93162F8A331CBE97D3B1BCD720D7E8C006C"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\scroll-world-concept-v1.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\scroll-world-concept-v1.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 12288,
+    "originalSha256": "842919ED82BC059E6981BA400A6AF8AB7743B47A76C5F0B6179E5553AD8E7CAF"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\brand-and-visual-evidence.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\brand-and-visual-evidence.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 1029,
+    "originalSha256": "C147E77509F452F959F17B93E20CEACD66D695BB37F7B57CEF57D5BF2F049CEF"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\content-and-evidence-approval.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\content-and-evidence-approval.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 2484,
+    "originalSha256": "0C8EC58E67F78991230197DACCF9D574F0BC524EDA317C8BA7C2A5826AFC3F3C"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\production-spec-scope.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\production-spec-scope.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 830,
+    "originalSha256": "209EDCEBCBFBD181B05872795EC06993D5F3C6C69B67EDE58A12AEADF22672EA"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\release-and-home-experience.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\release-and-home-experience.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 866,
+    "originalSha256": "DDC438940DF43725A4EDEF459943361F34EC49725B2608409BFC90E7334336FC"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\scroll-world-art-direction.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-art-direction.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 1058,
+    "originalSha256": "593CDD9569B4FEF716A5BBE64970EDA23E84C770020B3653F4730D6FDD88D6D7"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\scroll-world-camera-and-journey.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-camera-and-journey.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 1077,
+    "originalSha256": "6716E1613DF1A95639A851BD979A6541944D76CC7BA98B7DA1AA254CB0204824"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\scroll-world-concept-key-visual-and-style-guide.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-concept-key-visual-and-style-guide.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 3716,
+    "originalSha256": "4E3928D6AC5E829E54B42DB756AE718954256CAE2CC2332B3E1957F41D9DC3C3"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\scroll-world-media-delivery-spec.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-media-delivery-spec.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 2099,
+    "originalSha256": "09E9F656761DA4D6F0C80971E41260342A89059457174B191B45B122A6BBDAC6"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\scroll-world-mobile-and-budget.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\scroll-world-mobile-and-budget.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 1108,
+    "originalSha256": "A8F4EAC51B4AD03F279E910887D4E0D429780E6E02C2A9DBC2EE0491F33E6400"
+  },
+  {
+    "originalPath": "F:\\pnpline-landing\\docs\\wayfinder\\tickets\\technical-delivery-architecture.md",
+    "destinationPath": "F:\\pnpline-landing\\docs\\archive\\2026-prelaunch\\wayfinder\\tickets\\technical-delivery-architecture.md",
+    "disposition": "과거 자료 보관",
+    "bytes": 7940,
+    "originalSha256": "17002E5998F728D0177DBA98EB77E1D47C7DC1BEC599F71DFC488206CC1F6FC1"
+  }
+]
