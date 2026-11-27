@@ -125,7 +125,7 @@ function DeliveryInsetContent(){
  return <>
      <ul className="distribution-list" role="list">
       <li><ClipboardList size={22} absoluteStrokeWidth aria-hidden="true"/><div><strong>采购订单与包装</strong><p>采购订单及纸箱、托盘要求。</p></div></li>
-      <li><CalendarClock size={22} absoluteStrokeWidth aria-hidden="true"/><div><strong>预约交付</strong><p>收货时间与卸货通道。</p></div></li>
+      <li><CalendarClock size={22} absoluteStrokeWidth aria-hidden="true"/><div><strong>预约交付</strong><p>美国 B2B 配送与美国批量货物配送需核对收货时间及卸货通道。</p></div></li>
       <li><FileCheck2 size={22} absoluteStrokeWidth aria-hidden="true"/><div><strong>标签与交接</strong><p>标签要求与交付凭证。</p></div></li>
      </ul>
  </>;
@@ -141,7 +141,7 @@ function ReturnsInsetContent(){
      </ol>
      <Disclosure title="查看处理细节">
       <p>记录退货编号、SKU、数量和外观状况。确认是否需要照片、包装检查和产品专项检查。</p>
-      <p>确认是否需要重新贴标。仅在符合约定标准并获准后重新入库。将破损、缺件或待处理货物分开存放。</p>
+      <p>美国海外仓退货换标需先核对新标签与 SKU。美国海外仓重新贴标完成后，再按约定标准确认美国退货重新入库的条件。将破损、缺件或待处理货物分开存放。</p>
      </Disclosure>
  </>;
 }
@@ -362,7 +362,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
  </svg>
  <a className="skip-link" href="#main">跳转到正文</a><Navigation/><HeroServices/>
  <main id="main">
-  <section className="hero" id="top" aria-labelledby="hero-title"><div className="hero-copy"><h1 id="hero-title"><span className="hero-title-line">中国起运，</span><span className="hero-title-line">扎根北美。</span></h1><p>PNPLINE 自营美仓，<span className="hero-subtitle-phrase">跨境运输</span>&nbsp;+ 仓储+订单履约一体化</p><div className="hero-actions"><a className="button button-secondary" href="#services">了解服务<ArrowRight size={19}/></a></div></div></section>
+  <section className="hero" id="top" aria-labelledby="hero-title"><div className="hero-copy"><h1 id="hero-title"><span className="hero-title-line">美国自营海外仓，</span><span className="hero-title-line">一件代发与补货。</span></h1><p>PNPLINE 协调中国到美国物流，提供<span className="hero-subtitle-phrase">美国仓储服务</span>与订单履约，衔接备货、出库和配送。</p><div className="hero-actions"><a className="button button-secondary" href="#services">了解服务<ArrowRight size={19}/></a></div></div></section>
 
   <section className="chapter" id="services" aria-labelledby="services-title"><header className="chapter-heading"><h2 id="services-title">从发运<br/>到交付。</h2><p>四项服务，一套协调方案。<br/>确认服务范围，明确每一次交接。</p></header><div className="service-grid">{services.map((service,i)=>(
     <article className={`glass service-card service-${i}`} key={service.title} aria-labelledby={`service-title-${i}`}>
@@ -389,11 +389,11 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
       </CardDisclosure><ArrowLink>{channel.cta}</ArrowLink></article>)}</div></CompactChapter>
   </section>
 
-  <section className="chapter" id="freight-options"><Heading display copy={<>中美海运整柜、拼箱、空运对比，<br/>区分报价的路线、操作和交接要求</>}>按货量和时效，<br/>挑选运输渠道。</Heading>
+  <section className="chapter" id="freight-options"><Heading display copy={<>中国到美国海运整柜、拼箱与空运，<br/>按货量、时效和交接要求规划运输。</>}>按货量和时效，<br/>挑选运输渠道。</Heading>
    <CompactChapter label="运输方案"><div className="glass freight-workspace"><header className="freight-topline"><p>选择适合的运输方式</p><span className="freight-route">中国<ArrowRight size={16} aria-hidden="true"/>美国</span></header>
     <Tabs label="运输方式" items={freightLabels} renderLabel={index=>{const Icon=freightModeIcons[index];return <><Icon className="freight-mode-icon" strokeWidth={1.75} aria-hidden="true"/><span className="freight-mode-label"><strong>{freightLabels[index]}</strong><small>{freightHints[index]}</small></span></>;}}>{index=><div className="freight-copy"><div><h3>{freightModes[index].caption}</h3><p>{freightModes[index].copy}</p><ArrowLink>规划运输方案</ArrowLink></div><div className="freight-preparation freight-preparation-desktop"><h4>需要准备的信息</h4><Checks items={freightModes[index].checks}/></div><CardDisclosure className="freight-preparation freight-preparation-phone" title="需要准备的信息"><Checks items={freightModes[index].checks}/></CardDisclosure></div>}</Tabs>
     <FreightComparison/>
-    <p className="fine-print">运输路线、运力、时效和费用以实际货件确认为准。</p>
+    <p className="fine-print">中国到美国海外仓运输需确认起运、国际运输与到仓交接。美国海外仓头程运输的路线、运力、时效和费用以实际货件确认为准。</p>
    </div></CompactChapter>
   </section>
 
@@ -405,7 +405,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
    </div></CompactChapter>
   </section>
 
-  <section className="chapter warehouse-chapter" id="warehouse"><Heading display copy={<>标准化海外仓操作，<br className="warehouse-subtitle-mobile-break"/>定制化仓储服务，智能系统管理流程</>}>美国海外仓服务</Heading><div className="glass warehouse-workspace warehouse-workspace--panorama">
+  <section className="chapter warehouse-chapter" id="warehouse"><Heading display copy={<>从收货入库到订单出库，提供美国仓配一体化支持，<br className="warehouse-subtitle-mobile-break"/>衔接美国仓储配送服务。</>}>美国海外仓服务</Heading><div className="glass warehouse-workspace warehouse-workspace--panorama">
     <div className="warehouse-topline"><p>{warehouseLabels.title}</p><span className="warehouse-badge">{warehouseLabels.badge}</span></div>
     <Tabs label={warehouseLabels.title} items={stages.map(stage=>stage.name)} initial={0} renderLabel={i=>{const Icon=warehouseIcons[i];return <><Icon className="warehouse-tab-icon" size={24} strokeWidth={1.8} aria-hidden="true"/><span className="warehouse-tab-label"><strong>{stages[i].name}</strong><small>{warehouseLabels.sub[i]}</small></span></>;}}
       renderShared={i=><figure className="warehouse-visual">
@@ -424,7 +424,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
   </div></section>
 
   <section className="chapter" id="systems">
-    <Heading copy={<>提供您的平台、ERP 或 API 需求，确认支持的对接<br className="tablet-heading-break"/>方式以及需要查看的仓库记录。</>}>规划仓储<br/>系统对接。</Heading>
+    <Heading copy={<>美国海外仓系统对接需先说明平台、ERP 或 API 需求，<br className="tablet-heading-break"/>再确认支持的方式和所需仓库记录。</>}>规划仓储<br/>系统对接。</Heading>
     <div className="glass systems-workspace">
       <header className="systems-intro">
         <p className="systems-eyebrow">系统对接</p>
@@ -446,7 +446,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
   </section>
 
   <section className="chapter fulfillment-chapter" id="fulfillment-options">
-   <Heading display copy="FBM和FBA的操作流程">订单履约。</Heading>
+   <Heading display copy="PNPLINE 一件代发及美国订单履约服务，衔接美国电商仓储配送，按订单类型确认包装、贴标和交付流程。">订单履约。</Heading>
    <div className="glass fulfillment-workspace">
     <p className="fulfillment-topline">订单履约</p>
     <Tabs label="出库流程" items={outboundFlows.map(flow => flow.name)} renderLabel={index => {
@@ -521,7 +521,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
    <article className="glass b2b-panel distribution-card">
     <div className="distribution-label"><span><Truck size={24} aria-hidden="true"/></span>出库交付</div>
     <h3>B2B 交付</h3>
-    <p>根据批发或零售客户的收货要求，提前准备交付。</p>
+    <p>美国 B2B 仓储物流需结合订单和收货要求安排。美国 B2B 订单履约与美国零售渠道配送，应提前确认标签、预约和交接凭证。</p>
     <div className="distribution-inset distribution-inset-desktop">
      <h4>交付前需确认</h4>
      <DeliveryInsetContent/>
@@ -534,7 +534,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
    <article className="glass returns-panel distribution-card" id="returns">
     <div className="distribution-label"><span><PackageOpen size={24} aria-hidden="true"/></span>退货处理</div>
     <h3>明确退货去向</h3>
-    <p>退货到仓前，约定检查、重新贴标及重新入库的条件。</p>
+    <p>美国电商退货处理需先约定验收与处置范围。美国海外仓退货检查完成后，再确认换标和重新入库条件。</p>
     <div className="distribution-inset distribution-inset-desktop">
      <h4>退货处理流程</h4>
      <ReturnsInsetContent/>
@@ -590,16 +590,16 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
 
   <section className="chapter" id="pricing" aria-labelledby="pricing-heading">
    <header className="chapter-heading">
-    <h2 id="pricing-heading">核对您的物流报价。</h2>
-    <p>确认报价包含哪些服务，<br className="pricing-subtitle-mobile-break"/>以及何时可能产生额外费用。</p>
+    <h2 id="pricing-heading">核对美国海外仓报价。</h2>
+    <p>了解美国海外仓费用与收费依据，<br className="pricing-subtitle-mobile-break"/>确认仓储、履约、配送和附加费用。</p>
    </header>
    <div className="glass pricing-workspace">
     <header className="pricing-intro">
      <div>
       <span className="pricing-eyebrow">报价指南</span>
-      <h3>物流费用一览</h3>
+      <h3>美国海外仓收费标准</h3>
      </div>
-     <p>了解运输、收货、存储、订单履约和配送的常见计费方式，以及哪些因素会影响您的报价。</p>
+     <p>美国海外仓仓储费按占用空间与存储时长核对，美国海外仓一件代发费用按订单、件数与操作要求确认。中国到美国物流报价还需结合路线、体积和重量。</p>
     </header>
     <div className="pricing-columns">
      <div className="pricing-phone-rates">

@@ -1,7 +1,7 @@
 export const freightModes = [
-  { name: "海运整柜（FCL）", caption: "按货量规划整柜运输", copy: "根据货量、装柜方案和美国收货时间安排整柜运输。", checks: ["集装箱尺寸、装载方式和毛重", "起运地提货、港口交接和交付条款", "美国港口拖车、卸货要求和收货时段"] },
-  { name: "海运拼箱（LCL）", caption: "货量较小时灵活拼箱", copy: "货量不足整柜时，可与其他货物共享箱位。提前确认集货、拆箱及交接安排。", checks: ["纸箱或托盘尺寸、体积及能否堆叠", "集货和拆箱地点", "起运地和目的地操作费用"] },
-  { name: "空运", caption: "按交付时限规划空运", copy: "时效紧张或货值较高时，可结合货物特性和最终交付要求评估空运。", checks: ["备货日期、交付时限和可选航线", "用于报价的实际重量和体积重量", "电池、限制类货物及所需单证"] }
+  { name: "海运整柜（FCL）", caption: "按货量规划整柜运输", copy: "中国到美国整柜海运适合批量发货，需结合货量、装柜方案和美国收货时间安排。", checks: ["集装箱尺寸、装载方式和毛重", "起运地提货、港口交接和交付条款", "美国港口拖车、卸货要求和收货时段"] },
+  { name: "海运拼箱（LCL）", caption: "货量较小时灵活拼箱", copy: "中国到美国拼箱海运可让小批量货物共享箱位，需提前确认集货、拆箱及交接安排。", checks: ["纸箱或托盘尺寸、体积及能否堆叠", "集货和拆箱地点", "起运地和目的地操作费用"] },
+  { name: "空运", caption: "按交付时限规划空运", copy: "中国到美国空运可用于时效紧张或货值较高的货物，需结合产品特性与最终交付要求评估。", checks: ["备货日期、交付时限和可选航线", "用于报价的实际重量和体积重量", "电池、限制类货物及所需单证"] }
 ];
 export const comparison = [
   ["适用场景", "定期批量补货", "小批量或混合货物", "紧急或高价值货物"],
@@ -13,8 +13,8 @@ export const outboundFlows = [
   {
     name: "海外仓一件代发",
     hint: "买家收货",
-    title: "为每一笔订单做好发货准备",
-    copy: "明确单件订单的拣货、包装和发货要求。",
+    title: "美国 FBM 一件代发",
+    copy: "为亚马逊 FBM 等单件订单安排美国仓拣货、包装和发货，启动前确认 SKU 与包装要求。",
     art: "fulfillment",
     alt: "带输送线、扫描器和标签打印机的包装工作台。",
     steps: ["接收订单", "拣货与核验", "包装与贴标", "包裹交接"],
@@ -24,8 +24,8 @@ export const outboundFlows = [
   {
     name: "FBA 补货",
     hint: "亚马逊仓库收货",
-    title: "让库存为下一站做好准备",
-    copy: "按亚马逊仓库要求安排暂存、贴标和分批补货。",
+    title: "美国 FBA 补货",
+    copy: "美国海外仓 FBA 补货需按亚马逊仓库要求安排暂存、贴标和分批交付，提前核对发货计划。",
     art: "warehouse",
     alt: "仓储货架和托盘作业区域。",
     steps: ["制定发货计划", "备货与贴标", "装箱或打托", "预约交付"],
@@ -37,7 +37,7 @@ export const channels = [
   {
     "name": "亚马逊卖家",
     "platform": "Amazon FBA / FBM",
-    "intro": "双履约模式，满足平台备货、入仓操作流程",
+    "intro": "为亚马逊 FBM 海外仓发货与 FBA 补货规划不同流程。",
     "items": [
       {
         "title": "FBA 补货",
@@ -58,7 +58,7 @@ export const channels = [
   {
     "name": "独立站与社交电商",
     "platform": "Shopify / TikTok Shop",
-    "intro": "梳理订单、退货和店铺所需的系统对接。",
+    "intro": "针对 Shopify 美国海外仓与 TikTok Shop 美国海外仓需求，先核对订单、退货及系统对接方式。",
     "items": [
       {
         "title": "订单处理",
@@ -116,7 +116,7 @@ export const roles = [
 ];
 export const stages = [
   { name: "收货", title: "先明确入库交接要求", copy: "货物到仓前，确认入库形式、验收要求和随货单证。" },
-  { name: "库存", title: "梳理您的库存管理需求", copy: "核对货物尺寸、存储方式、库存记录及预计存储时长。" },
+  { name: "库存", title: "梳理您的库存管理需求", copy: "美国海外仓库存管理需核对货物尺寸、存储方式、库存记录及预计存储时长。" },
   { name: "出库", title: "为货物的下一站做好准备", copy: "按不同出库流程确认订单准备、包装和交付要求。" }
 ];
 export const steps = [
@@ -159,11 +159,11 @@ export const conditions = [
 ];
 export const inputs = [
   { name: "销售平台", description: "平台名称、店铺地区与 SKU 对应要求" },
-  { name: "企业 ERP", description: "订单字段与权威库存数据来源" },
-  { name: "API 要求", description: "文档、身份验证与字段映射" }
+  { name: "企业 ERP", description: "美国海外仓 ERP 对接需核对订单字段与库存数据来源" },
+  { name: "API 要求", description: "美国海外仓 API 对接需核对文档、身份验证与字段映射" }
 ];
 export const outputs = [
-  { name: "库存查询", description: "您需要查看的库存信息" },
+  { name: "库存查询", description: "美国海外仓库存查询所需的字段与更新频率" },
   { name: "收货记录", description: "您需要核对的入库信息" },
-  { name: "订单与出库", description: "订单准备和出库进度" }
+  { name: "订单与出库", description: "美国海外仓订单管理所需的订单状态与出库记录" }
 ];

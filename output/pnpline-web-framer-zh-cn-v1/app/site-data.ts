@@ -3,8 +3,8 @@ import {inquiryConfig} from "./inquiry-config";
 export const siteData = {
   name: "PNPLINE",
   language: "zh-CN",
-  homeTitle: "PNPLINE｜中美跨境运输、美国自营仓储与订单履约",
-  homeDescription: "与 PNPLINE 一起规划从中国到美国的运输、美国自营仓储和订单履约。",
+  homeTitle: "美国海外仓一件代发与FBA补货｜PNPLINE自营仓储",
+  homeDescription: "PNPLINE 自营美国海外仓，为跨境电商卖家、品牌和工厂提供美国仓储服务、一件代发、FBA 补货及 B2B 配送，协调中国到美国物流。了解仓储、订单履约和配送的收费依据，按货物与操作需求咨询报价。",
   privacyTitle: "您的询价信息｜PNPLINE 隐私声明",
   privacyDescription: inquiryConfig ? "了解 PNPLINE 如何处理询价信息及如何行使您的个人信息权利。" : "了解 PNPLINE 预览版如何在浏览器中保存询价草稿。询价信息不会发送到服务器。",
 } as const;
