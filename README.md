@@ -4,21 +4,34 @@
 
 ## 내 컴퓨터에서 실행하기
 
-Node.js 20.9.0 이상과 npm이 필요합니다. 아래 명령은 Windows PowerShell 기준입니다. 저장소 최상위 폴더에서 시작하세요.
+Node.js 20.9.0 이상과 npm이 필요합니다. 아래 명령은 Windows PowerShell 기준입니다.
+
+### 1. 홈페이지 작업 폴더로 이동하기
+
+이 안내서의 모든 `npm` 명령과 SEO 검사 명령은 **`output/pnpline-web-framer-zh-cn-v1`** 폴더에서 실행하세요.
+
+GitHub에서 복제한 저장소의 최상위 폴더(기본 이름 `PNPLINE-Web`)에서 PowerShell을 열고 다음 명령을 한 번 실행하세요. 이미 홈페이지 작업 폴더에 있다면 2단계로 넘어가세요.
 
 ```powershell
 Set-Location .\output\pnpline-web-framer-zh-cn-v1
+```
+
+새 터미널을 열었다면 `Get-Location`으로 현재 경로가 `\output\pnpline-web-framer-zh-cn-v1`로 끝나는지 확인하세요.
+
+### 2. 패키지 설치 및 개발 서버 실행하기
+
+```powershell
 npm ci
 npm run dev
 ```
 
 브라우저에서 [로컬 홈페이지](http://127.0.0.1:3213/)를 여세요. 소스 파일을 수정하면 화면에 변경 사항이 반영됩니다. 서버를 종료하려면 터미널에서 `Ctrl+C`를 누르세요.
 
-처음 설치할 때와 `package-lock.json`이 바뀌었을 때만 `npm ci`를 실행하면 됩니다. 이후 명령은 모두 이 README가 있는 폴더에서 실행하세요.
+처음 설치할 때와 `package-lock.json`이 바뀌었을 때만 `npm ci`를 실행하면 됩니다.
 
 ## 빌드와 검증
 
-개발 서버를 종료한 뒤 `npm run typecheck`로 타입 오류를 확인하세요. 운영 환경과 같은 정적 파일을 만들려면 **Aliyun OSS용 빌드**를 사용하세요.
+개발 서버를 종료한 뒤 같은 작업 폴더에서 `npm run typecheck`로 타입 오류를 확인하세요. 운영 환경과 같은 정적 파일을 만들려면 **Aliyun OSS용 빌드**를 사용하세요.
 
 ### Aliyun OSS용 빌드
 
@@ -28,7 +41,7 @@ $env:SITE_INDEXING = 'allow'
 npm run build:static
 ```
 
-빌드가 끝나면 `out/`에 홈페이지(`/`), 개인정보 처리방침(`/privacy/`), `robots.txt`, `sitemap.xml` 등이 생성됩니다. 이 명령으로는 운영 사이트에 파일이 올라가지 않습니다.
+빌드가 끝나면 작업 폴더 안의 `out/`에 홈페이지(`/`), 개인정보 처리방침(`/privacy/`), `robots.txt`, `sitemap.xml` 등이 생성됩니다. 이 명령으로는 운영 사이트에 파일이 올라가지 않습니다.
 
 - `SITE_URL`은 검색엔진에 알릴 대표 주소와 구조화 데이터에 사용합니다. 경로 없이 도메인까지 입력하세요.
 - `SITE_INDEXING`은 운영용이면 `allow`, 검색 결과에 노출되면 안 되는 검토용이면 `block`으로 설정하세요. 정적 빌드의 기본값은 `block`입니다. 설정을 바꾸면 다시 빌드해야 합니다.
@@ -41,6 +54,8 @@ node scripts/check-static-seo.cjs allow https://pnpline.cn
 ```
 
 ### Aliyun에 업로드하기
+
+업로드할 파일은 저장소 최상위 폴더를 기준으로 `output/pnpline-web-framer-zh-cn-v1/out/`에 있습니다.
 
 OSS와 ESA를 관리할 권한이 있는 계정으로 로그인하세요. 운영 사이트에 올리기 전에 위의 검사 결과에 `allow`가 표시되는지 확인하세요.
 
