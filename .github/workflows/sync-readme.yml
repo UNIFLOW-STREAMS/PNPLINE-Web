@@ -1,0 +1,37 @@
+name: Sync homepage README
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - output/pnpline-web-framer-zh-cn-v1/README.md
+      - scripts/sync-readme.py
+      - .github/workflows/sync-readme.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-homepage-readme
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Update root README and publish changes
+        run: |
+          python3 scripts/sync-readme.py
+          git add -- README.md
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync root README from Chinese homepage"
+          git push origin HEAD:main
