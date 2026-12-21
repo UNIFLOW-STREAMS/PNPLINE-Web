@@ -1,7 +1,0 @@
-node_modules/
-.next/
-.next-air/
-.next-production/
-*.tsbuildinfo
-.env*.local
-.next-full-overlay/
