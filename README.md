@@ -76,7 +76,7 @@ PowerShell 환경 변수는 현재 터미널에 남습니다. 같은 터미널�
 
 기본 설정에서는 견적 문의 폼에 내용을 입력하고 오류를 확인할 수 있습니다. **문의 내용은 서버로 전송되지 않습니다.** 초안은 현재 브라우저 탭의 세션 저장소에만 남습니다. 자주 묻는 질문의 이메일 링크를 누르면 메일 작성 창이 열리며, 사용자가 직접 보내야 합니다.
 
-실제 접수를 시작하려면 [.env.example](output/pnpline-web-framer-zh-cn-v1/.env.example)을 참고해 `NEXT_PUBLIC_INQUIRY_API_URL`에 HTTPS 접수 주소를 입력하고 동의 문서 버전과 개인정보 처리 안내 항목을 설정한 뒤 다시 빌드하세요. `NEXT_PUBLIC_`으로 시작하는 값은 브라우저에 공개되므로 비밀번호나 비밀 키를 넣지 마세요. 서버 설정은 [문의 접수 함수 안내서](functions/inquiry/README.ko.md)를 참고하세요.
+실제 접수를 시작하려면 [.env.example](output/pnpline-web-framer-zh-cn-v1/.env.example)을 참고해 `NEXT_PUBLIC_INQUIRY_API_URL`에 HTTPS 접수 주소를 입력하고 동의 문서 버전과 개인정보 처리 안내 항목을 설정한 뒤 다시 빌드하세요. `NEXT_PUBLIC_`으로 시작하는 값은 브라우저에 공개되므로 비밀번호나 비밀 키를 넣지 마세요. 서버 설정은 [문의 접수 함수 코드](functions/inquiry/aliyun.cjs)를 참고하세요.
 
 ## 수정할 파일 찾기
 
