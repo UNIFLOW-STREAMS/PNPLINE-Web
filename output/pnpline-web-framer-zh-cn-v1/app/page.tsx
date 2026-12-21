@@ -9,13 +9,18 @@ export const viewport: Viewport = {viewportFit: 'cover'};
 export function generateMetadata(): Metadata {
   const base = getSiteUrl();
   return {title: siteData.homeTitle, description: siteData.homeDescription,
-    ...(base && {alternates: {canonical: base}})};
+    ...(base && {
+      alternates: {canonical: base},
+      openGraph: {
+        type: 'website', siteName: siteData.name, locale: 'zh_CN', url: base,
+        title: siteData.homeTitle, description: siteData.homeDescription,
+      },
+    })};
 }
 
 export default function Home() {
   return <>
     <JsonLd data={homeStructuredData()}/>
-    <Landing alternateUrl={getSiteUrl(process.env.EN_SITE_URL ?? '') ??
-      (getSiteUrl() ? undefined : 'http://127.0.0.1:3212/')}/>
+    <Landing alternateUrl={getSiteUrl(process.env.EN_SITE_URL ?? '')}/>
   </>;
 }

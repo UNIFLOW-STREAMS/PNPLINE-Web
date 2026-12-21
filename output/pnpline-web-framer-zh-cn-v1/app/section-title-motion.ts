@@ -112,7 +112,9 @@ export function mountSectionTitles() {
   const headings = gsap.utils.toArray<HTMLElement>(
     '.air-site main :is(.chapter-heading h2, .b2b-panel > h2, .returns-panel > h2, .inquiry-intro h2)',
   );
-  const cards = gsap.utils.toArray<HTMLElement>('.air-site main :is(.glass, .quote-inquiry)');
+  const warehouseCards = gsap.utils.toArray<HTMLElement>('#warehouse :is(.warehouse-location, .warehouse-split)');
+  const seenCompactCards = new WeakSet<HTMLElement>();
+  const cards = gsap.utils.toArray<HTMLElement>('.air-site main :is(.glass, .quote-inquiry)').concat(warehouseCards);
   const customerGrid = document.querySelector<HTMLElement>('.air-site main #customers .customer-grid');
   const otherCards = cards.filter(card => !card.matches('.customer-card'));
 
@@ -198,10 +200,12 @@ export function mountSectionTitles() {
   media.add({motion: motionQuery, compact: compactLayoutQuery, desktop: desktopCardQuery}, ({conditions}) => {
     if (!conditions?.motion) return;
 
-    // Compact cards must be readable on the first frame, even after a disclosure
-    // shifts the next card into view. CSS still animates the reading surface;
-    // fading the whole card would also hide its text, artwork and controls.
-    if (conditions.compact) return;
+    // Observe current positions because expanding a panel can move later cards.
+    if (conditions.compact) {
+      return revealInViewOnce(cards, seenCompactCards, (card, onComplete) =>
+        gsap.from(card, {...cardEntrance, paused: true, clearProps: 'opacity', onComplete}),
+      );
+    }
 
     const desktopTargets = conditions.desktop && customerGrid ? otherCards : cards;
     desktopTargets.forEach(card => {

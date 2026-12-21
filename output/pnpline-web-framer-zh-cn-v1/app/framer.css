@@ -20,6 +20,9 @@
   --card-shadow: 0 20px 48px rgb(3 24 47 / .3), 0 4px 12px rgb(3 24 47 / .18);
 }
 html { scroll-padding-top: 112px; }
+/* Native deep links must arrive before the scroll animation measures the page.
+   In-page navigation sets its own motion preference in service-navigation.ts. */
+html:has(main :target:not(#top)) { scroll-behavior: auto; }
 .air-site[data-source-background=dark] { --source-shadow: 0 2px 5px rgb(3 24 47 / .8), 0 4px 18px rgb(3 24 47 / .45); }
 .site-nav {
   top: 16px;
@@ -547,6 +550,7 @@ main > .distribution-chapter > .chapter-heading {
 .air-site {
   --paper: #ffffff;
   --card-base-surface: #ffffff;
+  --card-rest-opacity: 65%;
   --card-inset-surface: #f1f4f4;
   --card-detail-surface: #e3eaea;
   --card-tab-hover-surface: var(--card-detail-surface);
@@ -1107,6 +1111,123 @@ html[lang="zh-CN"] #import-planning .import-intro h3 { font-family: 'Pretendard 
   #import-planning .import-workspace { padding: 20px; }
   #import-planning .import-detail { padding: 16px; }
 }
+
+#warehouse .warehouse-locations {
+  container-type: inline-size;
+  margin-block-end: clamp(16px, 2vw, 28px);
+  color: #192729;
+  text-shadow: none;
+  --location-pad: clamp(20px, 2.6vw, 32px);
+}
+.warehouse-location-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 24px;
+}
+.warehouse-location, .warehouse-split {
+  padding: var(--location-pad);
+  border-radius: 20px;
+  background-color: color-mix(in srgb, var(--card-base-surface) var(--card-rest-opacity), transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .warehouse-location, .warehouse-split { transition: background-color 380ms ease-in-out; }
+}
+.warehouse-locations :is(.warehouse-location, .warehouse-split):is(:has(:focus-visible), [data-card-in-view]) {
+  background-color: var(--card-base-surface);
+}
+@media (hover: hover) and (pointer: fine) {
+  .warehouse-locations :is(.warehouse-location, .warehouse-split):hover {
+    background-color: var(--card-base-surface);
+  }
+}
+.warehouse-location {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 16px;
+  min-width: 0;
+}
+.warehouse-locations :is(h3, h4, p) {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+#warehouse .warehouse-locations p { color: var(--graphite); font-size: 1rem; line-height: 1.7; }
+.warehouse-location h3 {
+  font-size: clamp(1.875rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+.warehouse-location h3 span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--deep-cyan);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.warehouse-area strong { color: var(--deep-cyan); font-size: 1.75rem; line-height: 1.25; }
+.warehouse-location h4, .warehouse-split h3 {
+  margin-bottom: 6px;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  font-weight: 700;
+}
+#warehouse .warehouse-location .warehouse-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid #dce2e1;
+  color: #45575b;
+  font-size: .9375rem;
+  line-height: 1.5;
+}
+.warehouse-address svg { flex: none; margin-top: 2px; color: var(--deep-cyan); }
+.warehouse-split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-top: 20px;
+  padding-block: 24px;
+}
+.warehouse-split > div { max-width: 48rem; }
+.warehouse-split .arrow-link {
+  min-height: 44px;
+  color: var(--deep-cyan);
+  font-weight: 700;
+}
+.warehouse-split .arrow-link svg { border-color: currentColor; flex: none; }
+.warehouse-split .arrow-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+@container (width < 45.5rem) {
+  .warehouse-location-grid { gap: 16px; grid-template-columns: minmax(0, 1fr); }
+  .warehouse-split { margin-top: 16px; }
+}
+
+/* Keep a collapsed tablet card at its own height when its neighbor opens. */
+.warehouse-location:has(> .card-disclosure) { align-self: start; }
+.warehouse-locations :is(.warehouse-location, .warehouse-split):has(> .card-disclosure) {
+  display: block;
+  padding: 0;
+}
+.warehouse-locations .card-disclosure > summary {
+  padding: 16px 20px;
+  border-radius: 20px;
+}
+.warehouse-locations .card-disclosure > summary:focus-visible {
+  outline: 3px solid var(--deep-cyan);
+  outline-offset: -4px;
+}
+.warehouse-locations .card-disclosure h3 {
+  margin: 0;
+  min-inline-size: 0;
+}
+.warehouse-location .card-disclosure h3 { font-size: 1.5rem; }
+.warehouse-location .card-disclosure h3 span { font-size: .9375rem; }
+.warehouse-locations .card-disclosure-body { padding: 0 20px 20px; }
+.warehouse-location .card-disclosure-body {
+  display: grid;
+  gap: 16px;
+}
+.warehouse-split .card-disclosure .arrow-link { margin-block-start: 12px; }
 
 /* Warehouse workflow: approved bilingual proposal, independent of film timing. */
 #warehouse .warehouse-workspace { padding: 32px; border-radius: 24px; }
@@ -2104,6 +2225,14 @@ html[lang="zh-CN"] .fulfillment-copy h3 {
 .air-site .faq-workspace .faq-answer p { color: #4c5550; line-height: 1.7; text-wrap: pretty; }
 :lang(zh-CN) .faq-answer { max-inline-size: 42em; }
 .faq-answer p + p { margin-block-start: 8px; }
+.faq-answer .arrow-link {
+  margin-block-start: 6px;
+  min-block-size: 44px;
+  gap: 10px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.faq-answer .arrow-link:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .2em; }
 .faq-contact {
   display: flex;
   justify-content: space-between;
@@ -2139,6 +2268,7 @@ html[lang="zh-CN"] .fulfillment-copy h3 {
   .faq-workspace :is(.faq-topic-icon, .faq-topic-copy small, .faq-meta-title) { display: none; }
   .faq-workspace .faq-meta-hint { display: inline; }
   .faq-topic-meta { margin-block-start: 14px; }
+  .air-site .faq-workspace .faq-answer p { font-size: 1rem; line-height: 1.75; }
   .faq-question summary { min-block-size: 48px; padding-block: 8px; gap: 10px; }
   .faq-toggle { inline-size: 28px; block-size: 28px; }
   .faq-contact { padding: 12px 14px; margin-block-start: 20px; }
@@ -2382,7 +2512,7 @@ html[lang="zh-CN"] #quote .inquiry-intro h2 { letter-spacing: 0; line-height: 1.
   position: relative;
   overflow: visible;
   background-image: none;
-  background-color: color-mix(in srgb, var(--card-surface) 65%, transparent);
+  background-color: color-mix(in srgb, var(--card-surface) var(--card-rest-opacity), transparent);
   box-shadow: 0 0 0 0 rgb(0 171 225 / 0), var(--card-shadow);
   transition: background-color var(--card-surface-transition),
     border-color 150ms cubic-bezier(0.2, 0, 0, 1),
@@ -2567,7 +2697,7 @@ html[lang="zh-CN"] #quote .inquiry-intro h2 { letter-spacing: 0; line-height: 1.
   }
 
   #services > .service-grid,
-  .air-site main > .chapter > :is(.glass, .quote-inquiry, .compact-chapter) {
+  .air-site main > .chapter > :is(.glass, .quote-inquiry, .compact-chapter, .warehouse-locations) {
     inline-size: calc(100% - 2 * var(--chapter-card-inset));
     margin-inline: auto;
   }

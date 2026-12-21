@@ -8,7 +8,7 @@ export function mountCardReadingState() {
   if (!main) return;
 
   const touchInput = window.matchMedia(touchInputQuery);
-  const cards = Array.from(main.querySelectorAll<HTMLElement>('.glass, .quote-inquiry'));
+  const cards = Array.from(main.querySelectorAll<HTMLElement>('.glass, .quote-inquiry, .warehouse-location, .warehouse-split'));
   let activeCards = new Set<HTMLElement>();
   let frame = 0;
 

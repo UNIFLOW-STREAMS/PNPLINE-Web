@@ -38,7 +38,7 @@ export function navigateToSection(event: MouseEvent<HTMLElement>) {
     link.hasAttribute('download')) return;
 
   const section = document.getElementById(link.hash.slice(1));
-  if (!section?.matches('main > section.chapter, main section.quote-inquiry') ||
+  if (!section?.matches('main > section.chapter, main section.quote-inquiry, main #returns') ||
     !landing.contains(section)) return;
 
   event.preventDefault();

@@ -265,7 +265,7 @@ export default function QuoteInquiry(){
    <div className="inquiry-layout">
     <div className="inquiry-intro">
      <span className="inquiry-eyebrow">货件规划</span>
-     <h2 id="inquiry-heading">预估价格</h2>
+     <h2 id="inquiry-heading">{inquiryConfig?"提交询价":"询价准备"}</h2>
      <p>先填写您已掌握的信息。选填项可留空，也可选择「不确定」。</p>
      <ul className="inquiry-guide">
       <li><span className="inquiry-guide-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 5v10l9 5 9-5V8M12 13v10M7 5.8l9 5" /></svg></span><span><strong>货物信息</strong><small>产品与月货量</small></span></li>
@@ -284,9 +284,9 @@ export default function QuoteInquiry(){
      <section inert={pending} className="inquiry-group" aria-labelledby="inquiry-group-1">
       <div className="inquiry-group-heading"><span aria-hidden="true">01</span><h3 id="inquiry-group-1">货物信息</h3></div>
       {inquiryConfig&&<div className="inquiry-field"><div><label htmlFor="inquiry-type">咨询类型</label><select id="inquiry-type" name="inquiryType" value={draft.inquiryType||inquiryTypes[0]} onChange={()=>{}} aria-invalid={!!errors.inquiryType} aria-describedby={described("inquiryType")}>{inquiryTypes.map(type=><option key={type}>{type}</option>)}</select>{error("inquiryType")}</div></div>}
-      <div className="inquiry-field"><div><label htmlFor="inquiry-cargo">产品／货物类别 <span className="inquiry-field-meta">必填</span></label><input id="inquiry-cargo" name="cargo" value={draft.cargo||""} onChange={()=>{}} placeholder="例如：棉质 T 恤" enterKeyHint="done" onBlur={e=>finishCargo(e.currentTarget.value)}
+      <div className="inquiry-field"><div><label htmlFor="inquiry-cargo">产品／货物类别 <span className="inquiry-field-meta">必填</span></label><input id="inquiry-cargo" name="cargo" value={draft.cargo||""} onChange={()=>{}} placeholder="例如：棉质 T 恤，FBA 换标装箱" enterKeyHint="done" onBlur={e=>finishCargo(e.currentTarget.value)}
         onCompositionStart={()=>{composingCargo.current=true;}} onCompositionEnd={()=>{composingCargo.current=false;}}
-        onKeyDown={handleCargoEnter} required maxLength={160} aria-invalid={!!errors.cargo} aria-describedby={described("cargo")}/>{error("cargo")}</div></div>
+        onKeyDown={handleCargoEnter} required maxLength={160} aria-invalid={!!errors.cargo} aria-describedby={described("cargo","inquiry-cargo-hint")}/><p className="inquiry-field-hint" id="inquiry-cargo-hint">请填写品名。可补充包装尺寸和所需操作，如退货验货、换标或重新入库。</p>{error("cargo")}</div></div>
       <div className="inquiry-field"><div><label htmlFor="inquiry-volume">月货量 <span className="inquiry-field-meta">选填</span></label><div className="inquiry-volume"><input id="inquiry-volume" name="volume" placeholder="例如：20" value={volume} onChange={e=>setVolume(e.target.value)} maxLength={32} aria-invalid={!!errors.volume} aria-describedby={described("volume","inquiry-volume-hint")}/><select name="unit" aria-label="月货量单位" value={uncertain?"":unit} onChange={e=>setUnit(e.target.value)} disabled={uncertain} aria-invalid={!!errors.unit} aria-describedby={described("unit")}><option value="">{uncertain?"无需选择单位":"选择单位"}</option>{volumeUnits.map(([value,label])=><option key={value} value={value}>{label}</option>)}</select>{unit==="Other unit"&&!uncertain&&<input className="inquiry-other-unit" name="otherUnit" value={draft.otherUnit||""} onChange={()=>{}} aria-label="其他货量单位" placeholder="填写您的计量单位" maxLength={40} aria-invalid={!!errors.otherUnit} aria-describedby={described("otherUnit")}/>}</div><p className="inquiry-field-hint" id="inquiry-volume-hint">尚不确定？此项可留空。</p>{error("volume")}{error("unit")}{error("otherUnit")}</div></div>
      </section>
      <section inert={pending} className="inquiry-group" aria-labelledby="inquiry-group-2" data-inquiry-reveal={revealedStep===2 || undefined}>
