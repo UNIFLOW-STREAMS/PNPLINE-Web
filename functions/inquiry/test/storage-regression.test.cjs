@@ -65,5 +65,6 @@ test('Tablestore preserves inquiry data, 64-bit timestamps and pagination across
   assert.equal(requests.PutRow.condition.rowExistence, ots.RowExistenceExpectation.EXPECT_NOT_EXIST);
   assert.deepEqual(requests.GetRow.columnsToGet, ['payloadHash']);
   assert.ok(requests.GetRange.filter.length);
+  assert.ok(requests.GetRange.columnsToGet.includes('smsEnabled'));
   assert.ok(requests.UpdateRow.condition.columnCondition.length);
 });

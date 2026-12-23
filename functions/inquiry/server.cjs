@@ -3,7 +3,7 @@ const { randomUUID, timingSafeEqual } = require('node:crypto');
 const { TextDecoder } = require('node:util');
 const { accept, MAX_BODY } = require('./core.cjs');
 
-function makeHandler({ origins, originToken, consentVersion, storeFor, log = console.error }) {
+function makeHandler({ origins, originToken, consentVersion, storeFor, smsEnabled = false, log = console.error }) {
   const token = Buffer.from(originToken);
   if (token.length < 32 || !consentVersion || !origins.length || origins.some((o) => new URL(o).origin !== o)) {
     throw new Error('invalid_inquiry_api_configuration');
@@ -54,7 +54,7 @@ function makeHandler({ origins, originToken, consentVersion, storeFor, log = con
     }
     try {
       const result = await accept({ id: req.headers['idempotency-key'], body, consentVersion,
-        store: storeFor(req.headers) });
+        smsEnabled, store: storeFor(req.headers) });
       finish(result.status, result.body);
     } catch {
       log(JSON.stringify({ event: 'inquiry_storage_error', requestId }));
@@ -69,6 +69,7 @@ if (require.main === module) {
     origins: requireEnv('INQUIRY_ORIGINS').split(',').map((value) => value.trim()),
     consentVersion: requireEnv('INQUIRY_CONSENT_VERSION'),
     originToken: requireEnv('INQUIRY_ORIGIN_TOKEN'),
+    smsEnabled: process.env.INQUIRY_SMS_ENABLED === 'true',
     storeFor: (headers) => makeStore({
       accessKeyId: headers['x-fc-access-key-id'], accessKeySecret: headers['x-fc-access-key-secret'],
       securityToken: headers['x-fc-security-token'],

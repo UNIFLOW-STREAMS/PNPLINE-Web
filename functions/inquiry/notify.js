@@ -31,6 +31,7 @@ exports.run = run;
 exports.handler = async function (_event, context) {
   const senders = {};
   for (const [channel, make] of Object.entries({ mail: makeSender, sms: makeSmsSender })) {
+    if (channel === 'sms' && process.env.INQUIRY_SMS_ENABLED !== 'true') continue;
     try {
       senders[channel] = make(context.credentials);
     } catch {

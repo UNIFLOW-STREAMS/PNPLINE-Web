@@ -76,7 +76,7 @@ test('HTTP intake authorizes origin, validates data and only acknowledges durabl
   assert.equal(store.rows.size, 1);
   const saved = store.rows.get(id);
   assert.equal(saved.notificationStatus, 'pending');
-  assert.equal(saved.smsStatus, 'pending');
+  assert.equal(saved.smsStatus, 'disabled');
   assert.equal(saved.consentVersion, consentVersion);
   assert.equal(saved.consentAcceptedAt, saved.receivedAt);
   outage = true;
@@ -89,7 +89,7 @@ test('HTTP intake authorizes origin, validates data and only acknowledges durabl
 
 test('concurrent notification workers send one internal mail with all inquiry fields', async () => {
   const id = randomUUID(), store = memoryStore();
-  await accept({ id, body, consentVersion, store });
+  await accept({ id, body, consentVersion, store, smsEnabled: true });
   const row = store.rows.get(id);
   const mails = [];
   const send = async (mail) => { mails.push(mail); };
@@ -121,7 +121,7 @@ test('the HTML notification includes the logo and safely escapes inquiry values'
 
 test('the worker skips previous routes and blocks new records without consent', async () => {
   const id = randomUUID(), store = memoryStore();
-  await accept({ id, body, consentVersion, store });
+  await accept({ id, body, consentVersion, store, smsEnabled: true });
   const row = store.rows.get(id);
   let sends = 0;
   const send = async () => { sends++; };
@@ -159,7 +159,7 @@ for (const outage of ['mail', 'sms']) {
     let current = Date.parse('2026-11-11T12:00:00Z'), unavailable = true;
     const now = () => current;
     const id = randomUUID(), store = memoryStore(), calls = { mail: [], sms: [] };
-    await accept({ id, body, consentVersion, store, now });
+    await accept({ id, body, consentVersion, store, now, smsEnabled: true });
     const senders = Object.fromEntries(Object.entries(calls).map(([channel, messages]) => [channel, async (message) => {
       messages.push(message);
       if (unavailable && channel === outage) throw new Error('unavailable');
@@ -182,3 +182,20 @@ for (const outage of ['mail', 'sms']) {
     assert.ok(calls.mail[0].htmlBody.includes(calls.sms[0].number));
   });
 }
+
+test('enabling SMS never queues earlier, retried or legacy inquiries', async () => {
+  const store = memoryStore();
+  const id = randomUUID();
+  await accept({ id, body: { ...body, smsEnabled: true }, consentVersion, store });
+  await accept({ id, body, consentVersion, store, smsEnabled: true });
+  const old = store.rows.get(id);
+  assert.equal(old.smsStatus, 'disabled');
+  assert.equal(old.nextSmsAt, '');
+  const legacy = { ...old, smsStatus: 'pending', nextSmsAt: old.receivedAt };
+  delete legacy.smsEnabled;
+  let count = 0;
+  const send = async () => { count++; };
+  assert.equal(await notifyOne({ row: legacy, store, send, channel: 'sms' }), 'skipped');
+  assert.equal(await notifyOne({ row: legacy, store, send }), 'sent');
+  assert.equal(count, 1);
+});

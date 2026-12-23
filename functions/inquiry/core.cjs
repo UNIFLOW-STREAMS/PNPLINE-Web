@@ -67,7 +67,7 @@ function expiryAfterYear(iso) {
   return date.toISOString();
 }
 
-async function accept({ id, body, consentVersion, store, now = Date.now }) {
+async function accept({ id, body, consentVersion, store, smsEnabled = false, now = Date.now }) {
   if (!inquiryIdPattern.test(id ?? '')) return { status: 400, body: { code: 'invalid_idempotency_key' } };
   const { fields, payload } = validate(body, consentVersion);
   if (fields) return { status: 422, body: { code: 'invalid_fields', fields } };
@@ -79,7 +79,9 @@ async function accept({ id, body, consentVersion, store, now = Date.now }) {
     deleteAfter: expiryAfterYear(receivedAt),
     notificationStatus: 'pending', notificationAttempts: 0,
     notificationRevision: randomUUID(), nextNotificationAt: receivedAt,
-    smsStatus: 'pending', smsAttempts: 0, smsRevision: randomUUID(), nextSmsAt: receivedAt,
+    // Only the intake configuration can opt a new record into SMS.
+    smsEnabled, smsStatus: smsEnabled ? 'pending' : 'disabled',
+    smsAttempts: 0, smsRevision: randomUUID(), nextSmsAt: smsEnabled ? receivedAt : '',
   });
   if (!created) {
     const existing = await store.hash(inquiryId);
@@ -97,7 +99,7 @@ const CHANNELS = {
 async function notifyOne({ row, store, send, channel = 'mail', now = Date.now }) {
   const keys = CHANNELS[channel];
   const time = now();
-  if (!keys || row.notificationRoute !== NOTIFICATION_ROUTE ||
+  if (!keys || (channel === 'sms' && row.smsEnabled !== true) || row.notificationRoute !== NOTIFICATION_ROUTE ||
       !['pending', 'sending'].includes(row[keys.status]) || !row[keys.due] || row[keys.due] > asIso(time)) return 'skipped';
   const attempts = row[keys.attempts];
   const update = (revision, status, count, next, nextRevision = randomUUID()) =>

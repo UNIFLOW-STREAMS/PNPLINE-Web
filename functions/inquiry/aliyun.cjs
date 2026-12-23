@@ -90,7 +90,9 @@ function makeStore(credentials) {
       };
       const dueChannels = new ots.CompositeCondition(ots.LogicalOperator.OR);
       dueChannels.addSubCondition(dueFor('notificationStatus', 'nextNotificationAt'));
-      dueChannels.addSubCondition(dueFor('smsStatus', 'nextSmsAt'));
+      const pendingSms = dueFor('smsStatus', 'nextSmsAt');
+      pendingSms.addSubCondition(match('smsEnabled', true));
+      dueChannels.addSubCondition(pendingSms);
       const filter = new ots.CompositeCondition(ots.LogicalOperator.AND);
       filter.addSubCondition(match('notificationRoute', NOTIFICATION_ROUTE));
       filter.addSubCondition(dueChannels);
@@ -99,7 +101,7 @@ function makeStore(credentials) {
         exclusiveEndPrimaryKey: key(ots.INF_MAX), direction: ots.Direction.FORWARD,
         columnFilter: filter, maxVersions: 1, limit: 50,
         columnsToGet: ['notificationStatus', 'notificationAttempts', 'notificationRevision', 'nextNotificationAt',
-          'smsStatus', 'smsAttempts', 'smsRevision', 'nextSmsAt', 'notificationRoute',
+          'smsEnabled', 'smsStatus', 'smsAttempts', 'smsRevision', 'nextSmsAt', 'notificationRoute',
           'receivedAt', 'consentVersion', 'consentAcceptedAt', 'inquiryType', 'cargo', 'shipping', 'volume', 'unit', 'otherUnit', 'destination', 'ior', 'email'],
       });
       return {
