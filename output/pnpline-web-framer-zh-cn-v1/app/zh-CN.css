@@ -1,3 +1,59 @@
+#services .service-actions, #services .service-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+#services .service-actions {
+  width: 100%;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--reading-link);
+}
+#services .service-actions {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+#services .service-compare { padding-block: 9px; }
+#services .service-compare:hover { text-decoration: underline; text-underline-offset: 4px; }
+#services .service-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #00abe1;
+  color: #062737;
+  padding: 8px 14px 8px 16px;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 100px;
+  white-space: nowrap;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+#services .service-buttons > a { flex: 1; }
+#services a.service-more:is(:hover,:focus-visible) { background: #242927; color: #fff6e8; }
+#services .service-actions a:focus-visible { outline: 3px solid #00617b; outline-offset: 3px; }
+@media (max-width: 480px) {
+  #services .service-buttons { width: 100%; gap: 6px; }
+  #services .service-more { padding-inline: 10px 8px; gap: 4px; }
+  #services .service-actions { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #services .service-more { transition: none; }
+}
+
+.air-site .service-guide-link {
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+.air-site .service-guide-link svg { display: inline; vertical-align: middle; }
+.air-site .service-guide-link:hover { text-decoration-thickness: 2px; }
+
 html[lang="zh-CN"] .hero h1 {
   font-size: clamp(46px, 6.4vw, 112px);
 }

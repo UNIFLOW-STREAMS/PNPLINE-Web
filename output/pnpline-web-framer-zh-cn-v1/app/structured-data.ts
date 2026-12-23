@@ -9,7 +9,7 @@ function identifiers(base: string | undefined) {
   return {url, organization: url('/#organization'), website: url('/#website')};
 }
 
-function sharedNodes(base: string | undefined) {
+export function sharedNodes(base: string | undefined) {
   const {url, organization, website} = identifiers(base);
   return [
     {

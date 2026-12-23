@@ -415,13 +415,20 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
      <div className="service-body">
       <p className="service-region">{service.region}</p>
       <ul className="service-scope">{service.scope.map(item=><li key={item}>{item}</li>)}</ul>
-      <ArrowLink href={`#${serviceTargets[i]}`}>{service.cta}</ArrowLink>
+      <div className="service-actions">
+        <a className="service-compare" href={`#${serviceTargets[i]}`}>{service.cta}</a>
+        <div className="service-buttons">
+         {service.details.map(({href,label}) => (
+          <a key={href} className="service-more" href={href}>{label}<ArrowUpRight size={17} aria-hidden="true"/></a>
+         ))}
+        </div>
+      </div>
      </div>
     </article>
    ))}</div></section>
 
   <section className="chapter fulfillment-chapter" id="fulfillment-options">
-   <Heading display copy="零售订单按单寄给买家。FBA 补货按入仓计划批量送往亚马逊仓库。">一件代发与 FBA 补货</Heading>
+   <Heading display copy={<><a className="service-guide-link" href="/fulfillment/">一件代发<ArrowUpRight size={16} aria-hidden="true"/></a>按订单寄给买家。<a className="service-guide-link" href="/fba-replenishment/">FBA 补货<ArrowUpRight size={16} aria-hidden="true"/></a>按入仓计划批量送往亚马逊仓库。</>}>一件代发与 FBA 补货</Heading>
    <div className="glass fulfillment-workspace">
     <p className="fulfillment-topline">按收货方选择出库方式</p>
     <Tabs label="出库流程" items={outboundFlows.map(flow => flow.name)} renderLabel={index => {
@@ -489,7 +496,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
   </section>
 
   <section className="chapter warehouse-chapter" id="warehouse">
-   <Heading display copy="根据到货港口、出库方式和收货地区，选择美国自营仓。">美国自营仓<br/>的位置与作业流程</Heading>
+   <Heading display copy={<>根据到货港口、出库方式和收货地区，选择<a className="service-guide-link" href="/us-warehouse/">美国自营仓<ArrowUpRight size={16} aria-hidden="true"/></a>。</>}>美国自营仓<br/>的位置与作业流程</Heading>
    <div className="warehouse-locations">
     <div className="warehouse-location-grid">
      <WarehousePanel title={<><span>美西海外仓</span>Carson, CA</>}>
@@ -544,7 +551,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
       </CardDisclosure><ArrowLink>{channel.cta}</ArrowLink></article>)}</div></CompactChapter>
   </section>
 
-  <section className="chapter" id="freight-options"><Heading display copy="中国到美国海运可选整柜或拼箱。急需补货时，可根据货量、到仓日期和费用比较海运与空运。">中国到美国物流</Heading>
+  <section className="chapter" id="freight-options"><Heading display copy={<><a className="service-guide-link" href="/china-us-freight/">中国到美国海运<ArrowUpRight size={16} aria-hidden="true"/></a>可选整柜或拼箱。急需补货时，可根据货量、到仓日期和费用比较海运与空运。</>}>中国到美国物流</Heading>
    <CompactChapter label="运输方案"><div className="glass freight-workspace"><header className="freight-topline"><p>选择适合的运输方式</p><span className="freight-route">中国<ArrowRight size={16} aria-hidden="true"/>美国</span></header>
     <Tabs label="运输方式" items={freightLabels} renderLabel={index=>{const Icon=freightModeIcons[index];return <><Icon className="freight-mode-icon" strokeWidth={1.75} aria-hidden="true"/><span className="freight-mode-label"><strong>{freightLabels[index]}</strong><small>{freightHints[index]}</small></span></>;}}>{index=><div className="freight-copy"><div><h3>{freightModes[index].caption}</h3><p>{freightModes[index].copy}</p><ArrowLink>咨询中美跨境物流报价</ArrowLink></div><div className="freight-preparation freight-preparation-desktop"><h4>需要准备的信息</h4><Checks items={freightModes[index].checks}/></div><CardDisclosure className="freight-preparation freight-preparation-phone" title="需要准备的信息"><Checks items={freightModes[index].checks}/></CardDisclosure></div>}</Tabs>
     <FreightComparison/>
@@ -558,7 +565,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
    </div></CompactChapter>
   </section>
 
-  <section className="chapter" id="import-planning"><Heading display copy={<>先梳理产品与交易信息。<br/>确认支持范围前，<br className="import-subtitle-mobile-break"/>请核对 IOR 需求、单证和各方责任。</>}>发货前的<br/>进口准备</Heading>
+  <section className="chapter" id="import-planning"><Heading display copy={<>先梳理产品与交易信息。<br/>确认<a className="service-guide-link" href="/import-support/">进口清关支持<ArrowUpRight size={16} aria-hidden="true"/></a>范围前，<br className="import-subtitle-mobile-break"/>请核对 IOR 需求、单证和各方责任。</>}>发货前的<br/>进口准备</Heading>
    <CompactChapter label="进口准备详情"><div className="glass import-workspace">
     <p className="import-workspace-title">{importTopics.title}</p>
     <ImportPhoneTopics/>
@@ -596,7 +603,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
    <article className="glass b2b-panel distribution-card">
     <div className="distribution-label"><span><Truck size={24} aria-hidden="true"/></span>出库交付</div>
     <h3>美国尾程派送</h3>
-    <p>美国海外仓尾程派送可将包裹寄给买家，或将托盘货物送往企业仓库、亚马逊仓库或零售商配送中心。咨询美国海外仓 B2B 发货时，请提供订单、货量和最终收货方。</p>
+    <p>美国海外仓尾程派送可将包裹寄给买家，或将托盘货物送往企业仓库、亚马逊仓库或零售商配送中心。咨询<a className="service-guide-link" href="/b2b-delivery/">美国海外仓 B2B 发货<ArrowUpRight size={16} aria-hidden="true"/></a>时，请提供订单、货量和最终收货方。</p>
     <div className="distribution-inset distribution-inset-desktop">
      <h4>交付前需确认</h4>
      <DeliveryInsetContent/>
@@ -617,7 +624,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
     <CardDisclosure className="distribution-inset distribution-inset-phone" title="退货处理流程">
      <ReturnsInsetContent/>
     </CardDisclosure>
-    <p>询价时请提供商品类别、预计件数及所需操作。检查、换标和重新入库的费用按实际处理项目核对。</p>
+    <p>询价时请提供商品类别、预计件数及所需操作。检查、<a className="service-guide-link" href="/returns-relabeling/">退货换标<ArrowUpRight size={16} aria-hidden="true"/></a>和重新入库的费用按实际处理项目核对。</p>
     <ArrowLink>咨询退货处理报价</ArrowLink>
    </article>
   </section>
@@ -667,7 +674,7 @@ export default function AirLanding({alternateUrl}: {alternateUrl?: string}){
   <section className="chapter" id="pricing" aria-labelledby="pricing-heading">
    <header className="chapter-heading">
     <h2 id="pricing-heading">美国海外仓<br/>报价怎么算？</h2>
-    <p>核对美国海外仓费用时，<br className="pricing-subtitle-mobile-break"/>先看需要哪些服务，再确认计费单位。</p>
+    <p>核对<a className="service-guide-link" href="/warehouse-pricing/">美国海外仓费用<ArrowUpRight size={16} aria-hidden="true"/></a>时，<br className="pricing-subtitle-mobile-break"/>先看需要哪些服务，再确认计费单位。</p>
    </header>
    <div className="glass pricing-workspace">
     <header className="pricing-intro">
